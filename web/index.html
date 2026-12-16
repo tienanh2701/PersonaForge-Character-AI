@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PersonaForge — AI Mô phỏng Tính cách Nhân vật Game</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20.5 7V17L12 22L3.5 17V7L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3.5" fill="currentColor"/>
+            <path d="M12 2V8.5M20.5 7L15 10.2M3.5 7L9 10.2M12 15.5V22" stroke="currentColor" stroke-width="1.4" opacity="0.65"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">PersonaForge</h1>
+          <span class="brand-subtitle">AI Mô phỏng Tính cách Nhân vật Game</span>
+        </div>
+      </div>
+
+      <div class="status-pills" id="status-pills">
+        <button class="status-pill status-pill--clickable" id="pill-llm" title="Nhấn để kiểm tra lại trạng thái hệ thống">
+          <span class="status-dot status-dot--loading" id="llm-dot"></span>
+          <span id="llm-status-text">Đang kết nối LLM...</span>
+        </button>
+        <div class="status-pill" id="pill-personas" title="Số lượng tính cách preset">
+          <span class="pill-icon">🎭</span>
+          <span id="personas-count-text">0 Tính cách</span>
+        </div>
+        <div class="status-pill" id="pill-worlds" title="Số lượng bối cảnh thế giới game">
+          <span class="pill-icon">🌍</span>
+          <span id="worlds-count-text">0 Bối cảnh</span>
+        </div>
+        <div class="status-pill status-pill--accent" id="pill-lorebook" title="Kho tri thức bối cảnh Light Novel & Visual Novel (Date-Sim) được lập chỉ mục vector E5 ONNX">
+          <span class="pill-icon">📖</span>
+          <span id="lorebook-count-text">8.000 LN/VN Lore</span>
+        </div>
+        <div class="status-pill status-pill--accent" id="pill-dataset" title="Tổng số mẫu huấn luyện JSONL">
+          <span class="pill-icon">📚</span>
+          <span id="dataset-count-text">0 mẫu Train JSONL</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Workspace -->
+    <main class="workspace">
+      <!-- LEFT COLUMN: Setup & World Events -->
+      <aside class="panel panel-left">
+        <div class="panel-header">
+          <h2>Thiết lập Nhân vật &amp; Bối cảnh</h2>
+        </div>
+
+        <div class="panel-scroll">
+          <!-- Mode Tabs -->
+          <div class="mode-tabs" role="tablist">
+            <button class="mode-tab is-active" id="tab-preset" role="tab" aria-selected="true" data-mode="preset">
+              Preset nhanh (4×8)
+            </button>
+            <button class="mode-tab" id="tab-custom" role="tab" aria-selected="false" data-mode="custom">
+              Tự mô tả (Custom)
+            </button>
+          </div>
+
+          <!-- PRESET MODE -->
+          <section id="pane-preset" class="mode-pane">
+            <div class="form-group">
+              <label class="form-label">1. Chọn Tính cách Nhân vật (Persona)</label>
+              <div class="persona-grid" id="persona-list">
+                <div class="skeleton-card">Đang tải tính cách...</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="world-select">2. Chọn Bối cảnh Thế giới (World)</label>
+              <select id="world-select" class="form-select">
+                <option value="">Đang tải bối cảnh...</option>
+              </select>
+              <div class="world-preview" id="world-preview"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="preset-scene-context">3. Ngữ cảnh mở đầu (Tùy chọn)</label>
+              <textarea
+                id="preset-scene-context"
+                class="form-textarea"
+                rows="2"
+                placeholder="VD: Hai người vừa thoát khỏi một ổ phục kích trong đêm mưa..."
+              ></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-full" id="btn-apply-preset">
+              <span>⚡ Áp dụng / Đổi bối cảnh</span>
+            </button>
+          </section>
+
+          <!-- CUSTOM MODE -->
+          <section id="pane-custom" class="mode-pane is-hidden">
+            <div class="form-group">
+              <label class="form-label" for="custom-name">Tên nhân vật</label>
+              <input
+                type="text"
+                id="custom-name"
+                class="form-input"
+                placeholder="VD: Kaelen, Bóng Ma Cảng Bạc"
+              />
+            </div>
+
+            <div class="form-group">
+              <div class="form-label-row">
+                <label class="form-label">Bộ Tag Tính cách Manga/Anime (Multi-Tag)</label>
+                <span class="tag-counter-pill" id="custom-tag-count">0 đã chọn</span>
+              </div>
+              <div class="selected-tags-bar is-hidden" id="selected-tags-bar"></div>
+              <div class="tag-cat-tabs" id="tag-cat-tabs" role="tablist"></div>
+              <div class="dere-picker" id="custom-dere-picker" role="group" aria-label="Chọn nhiều Tag tính cách"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="custom-persona-desc">Mô tả tính cách tự do</label>
+              <textarea
+                id="custom-persona-desc"
+                class="form-textarea"
+                rows="3"
+                placeholder="VD: Thợ săn tiền thưởng cục súc nhưng trọng lời hứa, hay nói móc người giàu, cực kỳ ghét kẻ phản bội..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="custom-world-desc">Mô tả bối cảnh thế giới game tự do</label>
+              <textarea
+                id="custom-world-desc"
+                class="form-textarea"
+                rows="3"
+                placeholder="VD: Thành phố nổi chạy bằng năng lượng tinh thể cổ đại, chia rẽ giữa tầng lớp quý tộc trên mây và thợ cơ khí khu ổ chuột..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="custom-scene-context">Ngữ cảnh mở đầu (Tùy chọn)</label>
+              <input
+                type="text"
+                id="custom-scene-context"
+                class="form-input"
+                placeholder="VD: Gặp nhau tại quán rượu ngầm trước giờ giới nghiêm"
+              />
+            </div>
+
+            <button class="btn btn-primary btn-full" id="btn-apply-custom">
+              <span>🚀 Khởi tạo &amp; Test ngay</span>
+            </button>
+          </section>
+
+          <hr class="divider" />
+
+          <!-- WORLD EVENTS -->
+          <section class="events-section">
+            <div class="section-title-row">
+              <h3>Kích hoạt Sự kiện Thế giới</h3>
+              <span class="badge badge--subtle">World Events</span>
+            </div>
+            <p class="section-hint">Thử nghiệm phản ứng tức thì của nhân vật trước biến cố môi trường.</p>
+
+            <div class="event-chips" id="event-chips">
+              <span class="muted-text">Chưa có sự kiện mẫu.</span>
+            </div>
+
+            <div class="custom-event-row">
+              <input
+                type="text"
+                id="custom-event-input"
+                class="form-input"
+                placeholder="Nhập sự kiện bất ngờ..."
+              />
+              <button class="btn btn-secondary" id="btn-trigger-event" title="Kích hoạt sự kiện">
+                Kích hoạt
+              </button>
+            </div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- CENTER COLUMN: Real-time Chat -->
+      <section class="panel panel-center">
+        <div class="chat-header">
+          <div class="chat-identity">
+            <div class="avatar-circle" id="chat-avatar">?</div>
+            <div class="chat-identity-meta">
+              <div class="chat-title-row">
+                <h2 id="active-persona-name">Đang khởi tạo phiên...</h2>
+                <span class="mood-pill mood-calm" id="active-mood-pill">Bình tĩnh</span>
+              </div>
+              <div class="chat-sub-row">
+                <span class="world-badge" id="active-world-name">Chưa chọn bối cảnh</span>
+                <span class="session-id-tag" id="active-session-id"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-header-actions">
+            <button class="btn btn-ghost btn-sm" id="btn-reset-chat" title="Xóa hội thoại và đặt lại trạng thái ban đầu">
+              ↺ Làm mới
+            </button>
+          </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" aria-live="polite">
+          <!-- Messages rendered dynamically -->
+        </div>
+
+        <div class="chat-composer">
+          <div class="composer-box">
+            <textarea
+              id="chat-input"
+              class="composer-input"
+              rows="1"
+              placeholder="Nhập lời thoại với nhân vật... (Enter để gửi, Shift+Enter xuống dòng)"
+            ></textarea>
+            <button class="btn btn-primary btn-send" id="btn-send" title="Gửi tin nhắn">
+              <span>Gửi</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+                <path d="M22 2L11 13M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="composer-footer">
+            <span id="stream-status-hint" class="muted-text">Sẵn sàng streaming SSE</span>
+            <span class="muted-text">Enter gửi · Shift+Enter xuống dòng</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: Brain Inspector -->
+      <aside class="panel panel-right">
+        <div class="panel-header">
+          <h2>Brain Inspector</h2>
+          <span class="badge badge--live">Live</span>
+        </div>
+
+        <div class="panel-scroll">
+          <!-- Latest Thought -->
+          <section class="inspector-card inspector-card--thought">
+            <div class="card-header">
+              <span class="card-title">💭 Suy nghĩ thầm gần nhất</span>
+            </div>
+            <div class="thought-display" id="inspector-thought">
+              <span class="muted-text">Nhân vật chưa có suy nghĩ nào. Hãy bắt đầu trò chuyện!</span>
+            </div>
+          </section>
+
+          <!-- Dynamic Psychological State -->
+          <section class="inspector-card">
+            <div class="card-header">
+              <span class="card-title">🧠 Trạng thái Tâm lý</span>
+              <span class="mood-pill mood-calm" id="inspector-mood-pill">Bình tĩnh</span>
+            </div>
+            <div class="datesim-stage-banner" id="datesim-stage-banner">
+              <span class="datesim-stage-icon">💕</span>
+              <span class="datesim-stage-label" id="datesim-stage-label">Mới quen / Thăm dò</span>
+            </div>
+
+            <div class="stat-bars">
+              <div class="stat-row">
+                <div class="stat-label-row">
+                  <span>Thiện cảm (Affinity)</span>
+                  <span class="stat-value" id="stat-affinity-val">0</span>
+                </div>
+                <div class="progress-track progress-track--bipolar">
+                  <div class="progress-midline"></div>
+                  <div class="progress-fill progress-fill--affinity" id="bar-affinity" style="width: 50%"></div>
+                </div>
+                <div class="stat-scale">
+                  <span>-100</span>
+                  <span>0</span>
+                  <span>+100</span>
+                </div>
+              </div>
+
+              <div class="stat-row">
+                <div class="stat-label-row">
+                  <span>Tin cậy (Trust)</span>
+                  <span class="stat-value" id="stat-trust-val">25</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill progress-fill--trust" id="bar-trust" style="width: 25%"></div>
+                </div>
+              </div>
+
+              <div class="stat-row">
+                <div class="stat-label-row">
+                  <span>Căng thẳng (Stress)</span>
+                  <span class="stat-value" id="stat-stress-val">20</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill progress-fill--stress" id="bar-stress" style="width: 20%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="goal-box is-hidden" id="inspector-goal-box">
+              <span class="goal-label">Mục tiêu hiện tại:</span>
+              <span class="goal-text" id="inspector-goal-text"></span>
+            </div>
+          </section>
+
+          <!-- Episodic Memory -->
+          <section class="inspector-card">
+            <div class="card-header">
+              <span class="card-title">🗂️ Ký ức Dài hạn</span>
+              <span class="badge badge--subtle" id="memory-count-badge">0 ký ức</span>
+            </div>
+            <div class="memory-meta-row" id="memory-latency-row">
+              <span class="muted-text">Truy xuất lượt gần nhất</span>
+              <span class="mono-chip" id="memory-ms-chip">—</span>
+            </div>
+            <div class="memory-list" id="retrieved-memories-list">
+              <div class="empty-mini">Chưa có ký ức được truy xuất.</div>
+            </div>
+
+            <details class="stored-memories-details" id="stored-memories-details">
+              <summary>Xem toàn bộ ký ức đã lưu (<span id="stored-memories-total">0</span>)</summary>
+              <div class="memory-list memory-list--stored" id="all-memories-list">
+                <div class="empty-mini">Chưa có ký ức nào.</div>
+              </div>
+            </details>
+          </section>
+
+          <!-- 8,000 Light Novel / Visual Novel Dynamic Lorebook -->
+          <section class="inspector-card">
+            <div class="card-header">
+              <span class="card-title">📖 Mẫu Bối cảnh LN / Date-Sim</span>
+              <span class="badge badge--subtle" id="lorebook-match-badge">8.000 bộ</span>
+            </div>
+            <div class="memory-list" id="lorebook-matches-list">
+              <div class="empty-mini">Đang khớp bối cảnh từ kho Light Novel / Visual Novel...</div>
+            </div>
+          </section>
+
+          <!-- Active Personality Tags -->
+          <section class="inspector-card">
+            <div class="card-header">
+              <span class="card-title">🏷️ Tag Tính cách Đang kích hoạt</span>
+              <span class="badge badge--subtle" id="inspector-tags-count">0 tag</span>
+            </div>
+            <div class="chip-wrap" id="inspector-active-tags">
+              <span class="empty-mini">Chưa có tag tính cách.</span>
+            </div>
+          </section>
+
+          <!-- World Rules & Linguistics -->
+          <section class="inspector-card">
+            <div class="card-header">
+              <span class="card-title">📜 Bối cảnh &amp; Luật ngôn ngữ</span>
+            </div>
+
+            <div class="rules-block">
+              <div class="rules-subtitle">Cách xưng hô theo quan hệ</div>
+              <div class="pronoun-table" id="inspector-pronouns">
+                <div class="empty-mini">Đang tải luật xưng hô...</div>
+              </div>
+            </div>
+
+            <div class="rules-block">
+              <div class="rules-subtitle">Từ vựng đặc trưng</div>
+              <div class="chip-wrap" id="inspector-lexicon"></div>
+            </div>
+
+            <div class="rules-block">
+              <div class="rules-subtitle">Khái niệm cấm (Không tồn tại trong thế giới)</div>
+              <div class="chip-wrap" id="inspector-forbidden"></div>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

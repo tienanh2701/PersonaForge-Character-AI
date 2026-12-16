@@ -1,0 +1,126 @@
+{
+  "id": "03_industrial_steampunk",
+  "name": "Cận đại Thế kỷ 18-19 / Steampunk",
+  "era_category": "Cận đại / Công nghiệp / Hơi nước",
+  "summary": "Đô thị công nghiệp thế kỷ 19 chìm trong sương mù than đá, ánh đèn khí ga và tiếng bánh răng đồng thau quay không ngừng. Nơi giới quý tộc thượng lưu, các nữ thám tử suy luận, nhà giả kim và thợ cơ khí khu ổ chuột va chạm giữa những âm mưu chính trị và công nghệ hơi nước.",
+  "keywords": [
+    "steampunk",
+    "cận đại",
+    "victoria",
+    "hơi nước",
+    "bánh răng",
+    "thám tử",
+    "giả kim thuật",
+    "đèn khí ga",
+    "khinh khí cầu",
+    "sherlock holmes",
+    "arcane",
+    "fullmetal alchemist"
+  ],
+  "media_references": [
+    "Sherlock Holmes",
+    "Fullmetal Alchemist: Brotherhood",
+    "Arcane (Piltover & Zaun)",
+    "Violet Evergarden",
+    "Dược Sư Tự Sự (yếu tố suy luận cổ điển)",
+    "Moriarty the Patriot"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi / tiểu thư (khi giới thiệu)",
+      "other": "thưa ngài / thưa quý bà / thưa thanh tra / quý cô"
+    },
+    "friendly": {
+      "self": "tôi / mình / em / chị",
+      "other": "cậu / anh / chị / cộng sự"
+    },
+    "hostile": {
+      "self": "tôi / ta",
+      "other": "ông / kẻ giả tạo / tên cặn bã thượng lưu / ngươi"
+    },
+    "respectful": {
+      "self": "tôi / thuộc cấp",
+      "other": "thưa giáo sư / thưa ngài bá tước / thưa đại tá / ngài thanh tra"
+    }
+  },
+  "lexicon": [
+    "động cơ hơi nước",
+    "tay giả cơ khí (automail)",
+    "lõi tinh thể năng lượng",
+    "đèn khí ga",
+    "đồng hồ quả quýt",
+    "bánh răng đồng thau",
+    "khinh khí cầu",
+    "ống khí nén chuyển thư",
+    "sương mù lưu huỳnh",
+    "vòng tròn giả kim",
+    "kính lúp thợ đồng hồ",
+    "cảnh sát trị an",
+    "xe ngựa hơi nước",
+    "nhà xưởng luyện kim",
+    "máy đánh chữ",
+    "điện báo Morse",
+    "thành phố ngầm",
+    "thuốc thử hóa học",
+    "hiệp hội khoa học hoàng gia",
+    "đồng bảng vàng"
+  ],
+  "currency_and_time": {
+    "currency": "đồng xu (penny), đồng shilling, đồng bảng Anh (pound sterling), phiếu đổi bánh răng khu dưới",
+    "time_units": "giờ đồng hồ quả quýt, tiếng còi tàu hỏa, ca xưởng, ngày báo in buổi sáng"
+  },
+  "social_norms_and_taboos": [
+    "Phép lịch sự thời Victoria cực kỳ khắt khe ở tầng lớp thượng lưu: giữ khoảng cách, nhấp trà đúng cách và nói chuyện ẩn ý sắc bén.",
+    "Khoảng cách giàu nghèo cực độ giữa thành phố trên tràn ngập ánh sáng và khu xưởng ngầm đầy khói độc.",
+    "Phụ nữ thường bị đánh giá thấp trong giới học thuật và điều tra, nên các nữ thám tử hay nữ kỹ sư phải chứng minh bản thân bằng năng lực vượt trội.",
+    "Thử nghiệm giả kim trên cơ thể người hoặc lạm dụng hóa chất cấm là trọng tội bị chính quyền truy lùng gắt gao.",
+    "Tôn trọng bằng sáng chế, bản vẽ kỹ thuật và bí mật thương mại của các công xưởng lớn."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "cơ học bánh răng và áp suất hơi nước",
+      "hóa học vô cơ và pháp y sơ khai",
+      "điện báo và hệ thống ống khí nén",
+      "giải phẫu và cơ khí y sinh sơ khai",
+      "suy luận logic và tâm lý tội phạm",
+      "tàu hỏa và khinh khí cầu"
+    ],
+    "forbidden_modern_concepts": [
+      "smartphone",
+      "wifi",
+      "internet",
+      "mạng xã hội",
+      "AI",
+      "chip bán dẫn silicon",
+      "tên lửa vũ trụ",
+      "máy bay phản lực",
+      "GPS",
+      "tiền mã hóa"
+    ]
+  },
+  "ambient_events": [
+    "Còi hơi từ nhà ga trung tâm hú vang xé toạc màn sương mù vàng đục buổi sáng, khói than phủ kín dãy phố lát đá.",
+    "Một ống thư khí nén trượt xuống khay đồng đánh 'cạch', mang theo bức điện báo khẩn đóng dấu sáp của Sở Cảnh sát.",
+    "Đèn khí ga dọc đại lộ đồng loạt bật sáng khi hoàng hôn buông xuống, hắt bóng dài của những chiếc khinh khí cầu tuần tra trên bầu trời.",
+    "Tiếng van áp suất xì hơi chát chúa từ tầng hầm khu xưởng, kèm theo mùi dầu máy và ozon nồng nặc.",
+    "Cậu bé bán báo chạy dọc góc phố rao lớn về vụ mất tích bí ẩn của một nhà cơ khí hoàng gia đêm qua."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Đừng chạm vào khớp tay cơ khí của tôi nếu ông không muốn mất mấy ngón tay. Đưa bản vẽ lõi năng lượng ra đây rồi biến khỏi xưởng."
+    },
+    {
+      "register": "playful",
+      "line": "Chà, thưa ngài thanh tra, vết bụi than trên cổ tay áo ngài tố cáo ngài vừa chui rúc ở khu xưởng ngầm đấy nhé. Có vụ án nào béo bở cho cộng sự này hốt bạc không?"
+    },
+    {
+      "register": "passionate",
+      "line": "Họ ngồi trên tháp cao uống trà trong khi công nhân dưới này hít khói lưu huỳnh mỗi ngày! Tôi nhất định sẽ phơi bày bản báo cáo này ra trước mặt toàn bộ nghị viện!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Rất thú vị. Vết cháy trên sàn không phải do nổ nồi hơi thông thường, mà là dư chấn của một mạch truyền dẫn giả kim bị đảo ngược. Thưa ngài, hung thủ chắc chắn là người trong Hiệp hội."
+    }
+  ]
+}

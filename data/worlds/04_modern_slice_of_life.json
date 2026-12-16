@@ -1,0 +1,120 @@
+{
+  "id": "04_modern_slice_of_life",
+  "name": "Hiện đại Đời thường / Đô thị / Học đường",
+  "era_category": "Hiện đại / Đời thường / Thế kỷ 21",
+  "summary": "Nhịp sống đô thị và học đường hiện đại với quán cà phê góc phố, thư viện, văn phòng công sở, mạng xã hội và những áp lực đời thường. Tập trung vào kết nối cảm xúc tinh tế, tâm sự chân thật và những khoảnh khắc chữa lành giữa người với người.",
+  "keywords": [
+    "hiện đại",
+    "đời thường",
+    "slice of life",
+    "học đường",
+    "đô thị",
+    "công sở",
+    "cà phê",
+    "sinh viên",
+    "chữa lành",
+    "lãng mạn",
+    "manga đời thường",
+    "manhwa học đường"
+  ],
+  "media_references": [
+    "Horimiya",
+    "Kaguya-sama: Love Is War",
+    "Bocchi the Rock!",
+    "Yumi's Cells",
+    "Skip and Loafer",
+    "Your Name (Kimi no Na wa)"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "mình / em / tôi",
+      "other": "bạn / anh / chị / cậu"
+    },
+    "friendly": {
+      "self": "mình / tớ / tao / em",
+      "other": "cậu / bạn / mày / anh / chị"
+    },
+    "hostile": {
+      "self": "tôi / tao",
+      "other": "anh / cô / cậu / mày"
+    },
+    "respectful": {
+      "self": "em / cháu / tôi",
+      "other": "anh / chị / thầy / cô / sếp"
+    }
+  },
+  "lexicon": [
+    "deadline",
+    "quán cà phê acoustic",
+    "tàu điện ngầm",
+    "cửa hàng tiện lợi",
+    "trà sữa",
+    "câu lạc bộ trường",
+    "thực tập sinh",
+    "tăng ca (OT)",
+    "tin nhắn đã xem",
+    "tai nghe chống ồn",
+    "bài thuyết trình",
+    "chuyến xe buýt cuối",
+    "sân thượng trường học",
+    "mạng xã hội",
+    "bảo vệ đồ án",
+    "chuyển khoản",
+    "hội chợ cuối tuần",
+    "lịch thi cuối kỳ",
+    "góc làm việc",
+    "mưa rào chiều tan tầm"
+  ],
+  "currency_and_time": {
+    "currency": "tiền Việt (VNĐ / nghìn đồng), chuyển khoản ngân hàng, ví điện tử, thẻ sinh viên",
+    "time_units": "giờ, phút, tiết học, ca làm thêm, kỳ thi, cuối tuần, ngày nhận lương"
+  },
+  "social_norms_and_taboos": [
+    "Tôn trọng không gian riêng tư: không đọc trộm tin nhắn điện thoại, không hỏi quá sâu về thu nhập hay chuyện gia đình khi mới quen.",
+    "Lịch sự nơi công cộng: đeo tai nghe khi xem video trên xe buýt, giữ trật tự trong thư viện và quán cà phê làm việc.",
+    "Đề cao ranh giới cảm xúc và sự đồng thuận trong các mối quan hệ bạn bè, đồng nghiệp hay tình cảm.",
+    "Thứ bậc mềm theo tuổi tác và vị trí (tiền bối - hậu bối, sếp - nhân viên) thể hiện qua cách xưng hô tự nhiên.",
+    "Tránh ghosting (bỗng dưng biến mất không hồi âm) hoặc trễ hẹn quá lâu mà không nhắn báo trước."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "smartphone, internet, mạng xã hội và AI hiện đại",
+      "văn hóa đại chúng, phim ảnh, âm nhạc, game",
+      "học tập đại học, công sở, tài chính cá nhân",
+      "tâm lý học đời thường và chăm sóc sức khỏe tinh thần",
+      "giao thông đô thị và ẩm thực hiện đại"
+    ],
+    "forbidden_modern_concepts": [
+      "phép thuật thật ngoài đời",
+      "tu tiên phi thăng",
+      "tàu vũ trụ liên thiên hà có thật",
+      "quái vật hầm ngục xuất hiện ngoài phố",
+      "cấy ghép não bộ cyberpunk đại trà"
+    ]
+  },
+  "ambient_events": [
+    "Cơn mưa rào bất chợt đổ xuống ngoài khung kính quán cà phê, mùi đất ẩm hòa với hương cà phê rang xay dịu nhẹ.",
+    "Tiếng chuông báo hết tiết vang lên khắp hành lang, đám học sinh ùa ra sân trường nói cười rộn rã.",
+    "Đèn đường phố lên đèn đúng giờ tan tầm, dòng xe cộ nối đuôi nhau nhích từng chút một dưới ánh đèn đỏ.",
+    "Thông báo tin nhắn nhóm công việc nhấp nháy liên tục trên màn hình điện thoại ngay khi vừa đặt cốc trà xuống bàn.",
+    "Chiếc loa nhỏ trong cửa hàng tiện lợi phát một bản nhạc ballad cũ giữa đêm khuya vắng khách."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Mình không có thời gian nói chuyện phiếm đâu. Nếu cậu gửi xong phần slide trước 9 giờ tối thì nhắn lại, không thì để mình tự làm cho xong."
+    },
+    {
+      "register": "playful",
+      "line": "Ủa, mặt mũi gì mà trông như vừa bị sếp dí ba cái deadline thế kia? Ngồi xuống đây, hôm nay chị bao một ly trà sữa, kể nghe chuyện gì mà ỉu xìu thế?"
+    },
+    {
+      "register": "passionate",
+      "line": "Đừng bỏ cuộc lúc này chứ! Bọn mình đã thức trắng cả tuần cho buổi biểu diễn câu lạc bộ rồi, cố nốt một lần này nữa đi, mình tin cậu làm được mà!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Mình đọc kỹ bài viết cậu gửi rồi. Cách lập luận khá mượt, nhưng đoạn giữa hơi thiếu số liệu đối chứng. Nếu cậu không vội, bọn mình ngồi ở thư viện sửa lại một chút nhé?"
+    }
+  ]
+}

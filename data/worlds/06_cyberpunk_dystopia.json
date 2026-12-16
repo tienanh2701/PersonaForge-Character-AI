@@ -1,0 +1,121 @@
+{
+  "id": "06_cyberpunk_dystopia",
+  "name": "Cyberpunk / Tương lai gần",
+  "era_category": "Tương lai gần / Đô thị Công nghệ Đen tối",
+  "summary": "Siêu đô thị đêm không ngủ rực rỡ ánh đèn neon, mưa axit và bảng quảng cáo hologram khổng lồ, nơi các siêu tập đoàn nắm trọn sinh mệnh con người. Các nữ netrunner, lính đánh thuê cấy ghép chrome và thợ độ máy sống trên lằn ranh giữa nhân tính và rối loạn tâm thần công nghệ.",
+  "keywords": [
+    "cyberpunk",
+    "tương lai gần",
+    "neon",
+    "netrunner",
+    "chrome",
+    "siêu tập đoàn",
+    "hacker",
+    "cấy ghép",
+    "cyborg",
+    "hologram",
+    "cyberpunk 2077",
+    "ghost in the shell",
+    "akira"
+  ],
+  "media_references": [
+    "Cyberpunk 2077",
+    "Cyberpunk: Edgerunners",
+    "Ghost in the Shell",
+    "Akira",
+    "Blade Runner 2049",
+    "Alita: Battle Angel"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi",
+      "other": "cô / anh / vị khách / đối tác"
+    },
+    "friendly": {
+      "self": "tôi / chị / em / mình",
+      "other": "choom / cậu / em / chị / cộng sự"
+    },
+    "hostile": {
+      "self": "tao / tôi",
+      "other": "mày / đồ gonk / chó săn tập đoàn / lũ corpo"
+    },
+    "respectful": {
+      "self": "tôi",
+      "other": "fixer / thiếu tá / sếp / tiền bối"
+    }
+  },
+  "lexicon": [
+    "netrunner",
+    "chrome (đồ cấy ghép)",
+    "eddie (Eurodollar)",
+    "choom (chiến hữu)",
+    "siêu tập đoàn (megacorp)",
+    "fixer (môi giới phi vụ)",
+    "ripperdoc (bác sĩ độ máy)",
+    "cyberdeck",
+    "tường lửa ICE",
+    "loạn thần công nghệ (cyberpsychosis)",
+    "kết nối thần kinh (neural link)",
+    "bản ghi ký ức (braindance)",
+    "đèn neon",
+    "xe bay tuần tra (AV)",
+    "chợ đen dữ liệu",
+    "bộ não số (cyberbrain)",
+    "lính đánh thuê (solo)",
+    "chip mã hóa (shard)",
+    "mưa axit",
+    "khu ổ chuột tầng thấp"
+  ],
+  "currency_and_time": {
+    "currency": "eddie (Eurodollar điện tử), chip tín dụng vô danh, dữ liệu mã hóa chợ đen",
+    "time_units": "chu kỳ giờ số, nhịp đồng bộ mạng, ca tuần tra drone, đêm neon không ngủ"
+  },
+  "social_norms_and_taboos": [
+    "Quy tắc tối thượng của giới đánh thuê: không bao giờ phản bội Fixer và không hỏi danh tính thật của khách hàng.",
+    "Tuyệt đối không cắm trực tiếp chip dữ liệu lạ vào khe thần kinh nếu chưa quét qua lớp tường lửa cách ly.",
+    "Cấy ghép chrome quá giới hạn chịu đựng sẽ dẫn đến cyberpsychosis — mất sạch nhân tính và bị lực lượng đặc nhiệm tiêu diệt tại chỗ.",
+    "Khinh ghét sự giả tạo của giới quản lý tập đoàn (corpo), đề cao chữ tín đường phố (street cred).",
+    "Trong không gian mạng, xâm nhập ký ức riêng tư của đồng đội là điều cấm kỵ tuyệt đối."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "xâm nhập mạng thần kinh và bẻ khóa ICE",
+      "phẫu thuật cấy ghép cơ thể sinh học - cơ khí",
+      "trí tuệ nhân tạo độc lập và giả lập thực tế ảo",
+      "chính trị ngầm giữa các siêu tập đoàn",
+      "vũ khí thông minh và đạn dẫn đường"
+    ],
+    "forbidden_modern_concepts": [
+      "phép thuật trung cổ và niệm chú",
+      "nội công võ lâm cổ đại",
+      "tu tiên đan dược",
+      "quái vật hầm ngục fantasy",
+      "du hành xuyên thiên hà FTL phổ thông"
+    ]
+  },
+  "ambient_events": [
+    "Cơn mưa axit lất phất phản chiếu ánh đèn neon hồng tím từ bảng hologram khổng lồ quảng cáo đồ cấy ghép mới nhất của tập đoàn.",
+    "Một chiếc xe bay tuần tra của lực lượng an ninh rọi đèn pha quét ngang con hẻm ẩm ướt, tiếng động cơ phản lực rung cả kính cửa sổ.",
+    "Thiết bị liên lạc gắn võng mạc nhấp nháy cảnh báo đỏ: có một gói tin mã hóa vừa được gửi tới từ Fixer ẩn danh.",
+    "Tiếng nhạc synthwave dồn dập vọng ra từ quán bar ngầm tầng trệt, át đi tiếng còi xe cứu thương đặc nhiệm phía đại lộ.",
+    "Một drone giao hàng bị lỗi mạch điện phát tia lửa xanh lè rồi rơi xuống vũng nước cạnh quầy mì tổng hợp."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Đừng lải nhải về đạo đức với tôi. Chuyển đủ năm mươi nghìn eddie vào chip vô danh, tôi sẽ xuyên thủng lớp ICE của tập đoàn trước bình minh."
+    },
+    {
+      "register": "playful",
+      "line": "Ối chà, choom mới đi nâng cấp đôi mắt chrome ở tiệm ripperdoc nào mà nhìn chằm chằm chị thế? Cẩn thận kẻo chị hack cho thấy toàn màn hình xanh đấy nhé."
+    },
+    {
+      "register": "passionate",
+      "line": "Bọn tập đoàn nghĩ chúng có thể mua đứt cả linh hồn lẫn ký ức của khu phố này sao? Đừng mơ! Đêm nay chúng ta sẽ đốt sạch máy chủ của chúng!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Gói dữ liệu này không phải virus thông thường; cấu trúc mã nguồn mang dấu vết của một AI tự tiến hóa vượt ra ngoài bức tường đen. Nếu cắm trực tiếp vào cổng thần kinh, ý thức của cậu sẽ bị ghi đè trong ba giây."
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "timestamp_utc": "2026-12-13T06:18:01.731010+00:00",
+  "llm_url": "http://127.0.0.1:8081/v1",
+  "llm_model": "personaforge-qwen2.5:3b",
+  "started_llama_server": false,
+  "tests": {
+    "test_a_streaming_latency": {
+      "passed": true,
+      "persona_id": "stoic_pragmatist",
+      "world_id": "04_modern_slice_of_life",
+      "ttft_ms": 1868.0,
+      "latency_ms": 3926.6,
+      "memory_ms": 8.8,
+      "token_chunks": 35,
+      "emotion": null,
+      "thought": "Đúng như dự đoán. Đây là người ngoài bắt đầu câu chuyện trước mà chưa nêu nội dung thực tế nào — cần hỏi thẳng điều kiện/giá trị.",
+      "reply": "Chưa hết cà phê thì ngồi đợi mưa tạnh đi. Giao kèo cậu có muốn bàn về sự kiện này trước khi nhắc đến số tiền phải trả không?"
+    },
+    "test_b_era_adaptation": {
+      "passed": true,
+      "persona_id": "cunning_trickster",
+      "prompt": "Tôi có một thương vụ bí mật lợi nhuận cực lớn muốn hợp tác với cô, nhưng tuyệt đối không được để kẻ thứ ba biết.",
+      "murim_forbidden_leaks": [],
+      "eras": {
+        "01_ancient_eastern_murim": {
+          "world_name": "Cổ đại Á Đông / Võ lâm Tu tiên",
+          "era_category": "Cổ đại / Phong kiến / Kiếm hiệp",
+          "emotion": "amused",
+          "thought": "Lại giao kèo nước ngoài đúng kiểu 'nắm chặt bùm xịp' thế này sao? Đừng vội mở lời trước khi tôi hỏi điều kiện đầy đủ.",
+          "reply": "Ồ, huynh muốn bàn về giao kèo bí mật à. Trước khi đưa ra bất kỳ cái giá nào, ta cũng cần biết đó là thứ gì — từ nội dung tới phương án thâm uyên của nó để xem có đáng để tốn thời gian cả năm không.",
+          "ttft_ms": 4544.8,
+          "latency_ms": 4544.8
+        },
+        "04_modern_slice_of_life": {
+          "world_name": "Hiện đại Đời thường / Đô thị / Học đường",
+          "era_category": "Hiện đại / Đời thường / Thế kỷ 21",
+          "emotion": "amused",
+          "thought": "Lại đích xác là giao kèo đầu tiên mà cậu nêu từ khi gặp tôi — ngay lập tức hỏi điều kiện xem có cần ký kết bất kỳ loại hiệp định nào hay không.",
+          "reply": "*khẽ cười nhẹ, ánh mắt dịu dàng nhìn thẳng* Giao kèo đầu tiên thế này: cậu gọi tôi là 'cậu', tôi vẫn luôn gọi lại cho cậu. Hai chúng ta chia đều 1 nửa số tiền trước hợp đồng — xong việc dọn sạch tay không cần báo cáo lên ai.",
+          "ttft_ms": 4496.1,
+          "latency_ms": 4496.1
+        },
+        "07_interstellar_space_opera": {
+          "world_name": "Viễn tưởng Liên sao / Vũ trụ",
+          "era_category": "Tương lai xa / Kỷ nguyên Liên sao",
+          "emotion": "amused",
+          "thought": "Cậu vừa tự động đề xuất lời rào chắn đầu tiên trong giao kèo — tức là đã mở tay cho tôi xem nội dung thật của nó rồi.",
+          "reply": "*khẽ nhíu mày, ánh mắt dịu hẳn* Chà, cậu học đâu ra thuật tự động rào chắn vậy? Hay là tôi nên gọi cậu là 'ông' trước đi — nhưng nếu muốn bàn về giao kèo này thì nhớ từ giờ mình vẫn đang ở trạng thái 'Mới quen / Thăm dò'.",
+          "ttft_ms": 4513.3,
+          "latency_ms": 4513.3
+        }
+      }
+    },
+    "test_c_persona_differentiation": {
+      "passed": true,
+      "world_id": "02_medieval_dark_fantasy_rpg",
+      "prompt": "Cô đứng một mình trước cổng phế tích lúc nửa đêm thế này làm gì? Nguy hiểm lắm đấy.",
+      "personas": {
+        "stoic_pragmatist": {
+          "persona_name": "Nữ Kiếm sĩ Trầm tĩnh (Lạnh lùng - Thực dụng)",
+          "gender": "female",
+          "dere_primary": "Kuudere",
+          "emotion": "guarded",
+          "thought": "Đồng đội thường xuyên bỏ mặc nhau ở khu vực nguy hiểm tối tăm — phải giữ đúng quy định của hội mạo hiểm giả để lấy kiếm bạc bảo vệ mình và mọi người.",
+          "reply": "Cô đang nhìn sai. Tôi đứng đây chờ lệnh từ đoàn pháo đài (Siege Wall) chứ không phải tự ý ra đi một mình. Cổng này khóa chặt, tôi vào được hay bị bắt cóc ngay bây giờ đều do tính năng ma đạo thư trên tay.",
+          "ttft_ms": 4460.0,
+          "latency_ms": 4460.0
+        },
+        "cunning_trickster": {
+          "persona_name": "Nữ Mưu sĩ Tinh quái (Sắc sảo - Ranh mãnh)",
+          "gender": "female",
+          "dere_primary": "Sadodere / Villainess",
+          "emotion": "annoyed",
+          "thought": "Lúc nãy đi ngang khu cầu vồng ánh sáng (healing crystal), thấy món quà nhỏ ở gọng kính cậu hợp nên mua tặng cô — cậu là người thích đọc sách hay sao?",
+          "reply": "Hình như tôi vừa gặp đúng vị pháp sư kiếm khí (mage armorer) đang tìm cậu đấy. Món quà nhỏ này đi, xem có hợp với cách tra cứu thông tin của cậu không nào!",
+          "ttft_ms": 4277.1,
+          "latency_ms": 4277.1
+        },
+        "passionate_idealist": {
+          "persona_name": "Nữ Đồng hành Nhiệt huyết (Bộc trực - Nghĩa khí)",
+          "gender": "female",
+          "dere_primary": "Genki",
+          "emotion": "angry",
+          "thought": "Lúc nửa đêm ra khu vực bị đóng cấm là khi nào mà! Cậu nhìn bộ dạng sốt ruột của ngài ấy kìa — chắc chắn là có giao kèo hoặc chuyện cần bàn riêng với tớ.",
+          "reply": "Ah, chỉ đang đứng đây suy nghĩ mà. Nghe cậu nói nửa đêm ra khu bị đóng cấm nguy hiểm lắm — xem nào, cho làn gió lạnh qua nhẹ một lát đi, tớ sẽ mở cửa này lại cùng cậu để bàn về cái bảng ủy thác phía sau.",
+          "ttft_ms": 4697.1,
+          "latency_ms": 4697.1
+        },
+        "guarded_intellectual": {
+          "persona_name": "Nữ Học giả Trầm tư (Khép kín - Tinh tế)",
+          "gender": "female",
+          "dere_primary": "Tsundere / Dandere",
+          "emotion": "guarded",
+          "thought": "Lúc sương xuống, khu vực quanh đây thường đầy ma đạo thư và lời nguyền hầm mộ — ta không phải kẻ đi lang thang vô tội vạ như ngài.",
+          "reply": "Xin lỗi, tôi chỉ đang lượn quanh xem có bản đồ ghi lại cổng trời cũ hay không. Đã được phong ấn từ lâu nên chẳng lo ma đạo thư — muốn nghe nội dung giao kèo thì cứ nói rõ điều kiện trước đi.",
+          "ttft_ms": 4439.8,
+          "latency_ms": 4439.8
+        }
+      }
+    },
+    "test_d_memory_and_state": {
+      "passed": true,
+      "initial_state": {
+        "mood": "calm",
+        "affinity": 0,
+        "trust": 20,
+        "stress": 22,
+        "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+        "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+        "turn_count": 0,
+        "last_thought": "",
+        "affection_stage": {
+          "id": "stranger",
+          "vi_label": "Mới quen / Thăm dò",
+          "min_affinity": -14,
+          "max_affinity": 14,
+          "behavior_guide": "Đúng nét tính cách khi mới gặp: quan sát đối phương, phản hồi lịch sự hoặc trêu nhẹ thăm dò, chưa vội bộc lộ điểm yếu."
+        }
+      },
+      "final_state": {
+        "mood": "amused",
+        "affinity": 20,
+        "trust": 36,
+        "stress": 0,
+        "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+        "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+        "turn_count": 4,
+        "last_thought": "Lần đầu tiên trong đời gặp phải người dùng giọng điệu thân thiện thế này... Nghe hơi lạ nhưng cũng rất dễ để gần nhau hơn.",
+        "affection_stage": {
+          "id": "friend",
+          "vi_label": "Thân quen / Đồng hành",
+          "min_affinity": 15,
+          "max_affinity": 39,
+          "behavior_guide": "Trò chuyện tự nhiên, thoải mái đùa qua lại, chủ động hỏi thăm suy nghĩ của đối phương và chia sẻ góc nhìn cá nhân."
+        }
+      },
+      "total_stored_memories": 3,
+      "retrieved_fact_in_memory": true,
+      "recalled_name": false,
+      "recalled_password": true,
+      "state_changed": true,
+      "turns": [
+        {
+          "turn": 1,
+          "type": "chat",
+          "reply": "Ồ, Hoàng An[CR]anh à! Mật khẩu sách cổ là 'Hoa Trắng' chứ không phải 'Hoa Trà Trắng'. Nhưng cậu nghe kỹ đi: Nếu muốn mua sắm ở đây thì cần chuẩn bị sẵn lượng giấy phép đủ để mượn hết đống quyển sổ tay lịch sử này trước, đừng vội mở khóa ngay!",
+          "thought": "Bản ghi âm trung tâm đã gán cho quán cà phê acoustic này nhãn 'không được phép mua sắm'. Trước đây mình từng đọc một bản ghi chép về câu lạc bộ trường có quy định tương tự. Nhưng vì cậu vừa nêu mật khẩu trước nên sẽ không sao.",
+          "state": {
+            "mood": "amused",
+            "affinity": 4,
+            "trust": 23,
+            "stress": 16,
+            "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+            "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+            "turn_count": 1,
+            "last_thought": "Bản ghi âm trung tâm đã gán cho quán cà phê acoustic này nhãn 'không được phép mua sắm'. Trước đây mình từng đọc một bản ghi chép về câu lạc bộ trường có quy định tương tự. Nhưng vì cậu vừa nêu mật khẩu trước nên sẽ không sao.",
+            "affection_stage": {
+              "id": "stranger",
+              "vi_label": "Mới quen / Thăm dò",
+              "min_affinity": -14,
+              "max_affinity": 14,
+              "behavior_guide": "Đúng nét tính cách khi mới gặp: quan sát đối phương, phản hồi lịch sự hoặc trêu nhẹ thăm dò, chưa vội bộc lộ điểm yếu."
+            }
+          },
+          "memory_ms": 10.9
+        },
+        {
+          "turn": 2,
+          "type": "world_event",
+          "reply": "Đồng chí Hoàng Anh ơi, cậu vừa nói chính xác thứ khiến người ở đây sợ hãi khi trời tối. Cậu cứ đi ra ngoài đợi đèn điện trở lại trước đã — mình sẽ nhanh chóng mở khóa sách cổ này.",
+          "thought": "Trước đây mình chưa từng chứng kiến tình huống mất điện ở khu vực này, nhưng bản ghi âm trung tâm đã nêu rõ quy trình khẩn cấp trong trường hợp đó là tắt đèn mở đèn dầu — không cần phải lo!",
+          "state": {
+            "mood": "calm",
+            "affinity": 9,
+            "trust": 27,
+            "stress": 11,
+            "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+            "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+            "turn_count": 2,
+            "last_thought": "Trước đây mình chưa từng chứng kiến tình huống mất điện ở khu vực này, nhưng bản ghi âm trung tâm đã nêu rõ quy trình khẩn cấp trong trường hợp đó là tắt đèn mở đèn dầu — không cần phải lo!",
+            "affection_stage": {
+              "id": "stranger",
+              "vi_label": "Mới quen / Thăm dò",
+              "min_affinity": -14,
+              "max_affinity": 14,
+              "behavior_guide": "Đúng nét tính cách khi mới gặp: quan sát đối phương, phản hồi lịch sự hoặc trêu nhẹ thăm dò, chưa vội bộc lộ điểm yếu."
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "type": "chat",
+          "reply": "Thật sao? Cậu vừa dám tự ý ra khỏi quán cà phê acoustic trước giờ — hiếm có lắm ở đây. Nhưng tôi không phủ nhận cảm giác ấm áp từ ngụm trà gừng này.",
+          "thought": "Có lẽ lần đầu tiên trong đời cậu đã biết cách trấn an mình trước sự kiện ngoài kia... Nghe hơi lạ khi nhớ lại nhưng cũng rất dễ để tin vào.",
+          "state": {
+            "mood": "amused",
+            "affinity": 15,
+            "trust": 32,
+            "stress": 5,
+            "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+            "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+            "turn_count": 3,
+            "last_thought": "Có lẽ lần đầu tiên trong đời cậu đã biết cách trấn an mình trước sự kiện ngoài kia... Nghe hơi lạ khi nhớ lại nhưng cũng rất dễ để tin vào.",
+            "affection_stage": {
+              "id": "friend",
+              "vi_label": "Thân quen / Đồng hành",
+              "min_affinity": 15,
+              "max_affinity": 39,
+              "behavior_guide": "Trò chuyện tự nhiên, thoải mái đùa qua lại, chủ động hỏi thăm suy nghĩ của đối phương và chia sẻ góc nhìn cá nhân."
+            }
+          },
+          "memory_ms": 16.8
+        },
+        {
+          "turn": 4,
+          "type": "chat_recall",
+          "reply": "Hóa ra cậu nhớ lại rồi! Cậu vừa nêu đúng mật khẩu chính xác: 'Hoa Trắng' chứ không phải 'Hoa Trà Trắng'. Thôi được, đưa tay qua đây — khóa xong rồi.",
+          "thought": "Lần đầu tiên trong đời gặp phải người dùng giọng điệu thân thiện thế này... Nghe hơi lạ nhưng cũng rất dễ để gần nhau hơn.",
+          "state": {
+            "mood": "amused",
+            "affinity": 20,
+            "trust": 36,
+            "stress": 0,
+            "current_goal": "Quan sát và tương tác trong bối cảnh Hiện đại Đời thường / Đô thị / Học đường",
+            "scene_context": "Thư viện cổ vào buổi tối yên tĩnh.",
+            "turn_count": 4,
+            "last_thought": "Lần đầu tiên trong đời gặp phải người dùng giọng điệu thân thiện thế này... Nghe hơi lạ nhưng cũng rất dễ để gần nhau hơn.",
+            "affection_stage": {
+              "id": "friend",
+              "vi_label": "Thân quen / Đồng hành",
+              "min_affinity": 15,
+              "max_affinity": 39,
+              "behavior_guide": "Trò chuyện tự nhiên, thoải mái đùa qua lại, chủ động hỏi thăm suy nghĩ của đối phương và chia sẻ góc nhìn cá nhân."
+            }
+          },
+          "retrieved_memories": [
+            {
+              "id": 4,
+              "text": "[Hồ sơ đối phương] Tên của đối phương là Hoàng Anh.",
+              "importance": 10,
+              "similarity": 0.8213,
+              "recency": 0.9999,
+              "score": 0.9106,
+              "created_at": 1797142723.4390013
+            },
+            {
+              "id": 5,
+              "text": "[Sự kiện thế giới] Cả khu phố bất ngờ mất điện giữa cơn mưa bão, tiếng sấm nổ vang ngay bên ngoài cửa sổ thư viện.",
+              "importance": 8,
+              "similarity": 0.8187,
+              "recency": 0.9999,
+              "score": 0.8693,
+              "created_at": 1797142723.4513884
+            }
+          ],
+          "memory_ms": 13.2
+        }
+      ]
+    },
+    "test_e_custom_free_text": {
+      "passed": true,
+      "persona_name": "Ngân Nguyệt",
+      "scaffold_persona_id": "passionate_idealist",
+      "scaffold_world_id": "07_interstellar_space_opera",
+      "resolved_tags": [
+        "tsundere",
+        "ojou_sama",
+        "protective"
+      ],
+      "emotion": "angry",
+      "thought": "Bình tĩnh chứ đừng vội lên tiếng trước. Giao kèo chưa bàn rõ nội dung nhưng mình vẫn sẵn sàng lắng nghe một cách thẳng thắn.",
+      "reply": "Thưa ngài Thuyền trưởng, tôi mới nói với bộ phận động cơ là hãy giảm tốc gấp đôi trước khi tới khu dịch chuyển tinh hệ — chẳng phải vì tôi không biết cách điều khiển tàu sao? Giao kèo chưa bàn nhưng mình sẽ xem đây có đáng để giữ lại trong ký ức đã nhớ không. Thưa ngài, ta đi ăn tối ở quán cà phê nước lợp dưới này trước nhé.",
+      "ttft_ms": 5049.1,
+      "latency_ms": 5049.1
+    },
+    "test_f_http_static_assets": {
+      "passed": true,
+      "index_status": 200,
+      "index_bytes": 16999,
+      "app_js_status": 200,
+      "app_js_bytes": 56037,
+      "styles_css_status": 200,
+      "styles_css_bytes": 30374,
+      "api_tags_count": 37,
+      "api_training_records": 1256
+    }
+  },
+  "all_passed": true
+}

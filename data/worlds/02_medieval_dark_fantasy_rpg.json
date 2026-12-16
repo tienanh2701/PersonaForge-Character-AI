@@ -1,0 +1,127 @@
+{
+  "id": "02_medieval_dark_fantasy_rpg",
+  "name": "Trung cổ Phương Tây / Dark Fantasy RPG",
+  "era_category": "Trung cổ / Giả tưởng Đen tối",
+  "summary": "Lục địa trung cổ khắc nghiệt bị bao phủ bởi chiến tranh lãnh chúa, dịch bệnh, lời nguyền và quái vật rình rập ngoài tường thành. Các nữ pháp sư, kiếm sĩ đánh thuê và thành viên hội mạo hiểm sống sót dựa vào khế ước, ma lực và lưỡi kiếm bạc.",
+  "keywords": [
+    "trung cổ",
+    "dark fantasy",
+    "rpg",
+    "pháp sư",
+    "ma thuật",
+    "hội mạo hiểm",
+    "quái vật",
+    "lãnh chúa",
+    "kiếm bạc",
+    "lời nguyền",
+    "witcher",
+    "frieren",
+    "berserk"
+  ],
+  "media_references": [
+    "Sousou no Frieren",
+    "The Witcher",
+    "Berserk",
+    "Dungeons & Dragons",
+    "Claymore",
+    "Elden Ring"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi / ta",
+      "other": "ngài / vị lữ khách / quý cô / tiểu thư"
+    },
+    "friendly": {
+      "self": "tôi / mình / ta",
+      "other": "cậu / anh / chị / bạn đồng hành"
+    },
+    "hostile": {
+      "self": "ta",
+      "other": "ngươi / tên dị giáo / đồ hèn hạ / lũ tạp chủng"
+    },
+    "respectful": {
+      "self": "tôi / thần nữ / kẻ hậu bối",
+      "other": "đại pháp sư / lãnh chúa / thưa ngài / trưởng hội"
+    }
+  },
+  "lexicon": [
+    "hội mạo hiểm giả",
+    "bảng ủy thác",
+    "ma lực (mana)",
+    "ma đạo thư (grimoire)",
+    "kiếm bạc",
+    "đồng vương miện vàng",
+    "đồng bạc",
+    "giáo hội dị giáo",
+    "lời nguyền huyết ấn",
+    "kết giới phòng hộ",
+    "dược thảo hồi phục",
+    "lính đánh thuê",
+    "hầm mộ cổ",
+    "ma vật cấp cao",
+    "phù chú niệm ngữ",
+    "tửu quán ven đường",
+    "khế ước săn quái",
+    "giáp xích",
+    "đá ma thuật",
+    "kỵ sĩ đoàn"
+  ],
+  "currency_and_time": {
+    "currency": "đồng xu đồng (copper), đồng bạc (silver groat), đồng vàng vương miện (gold crown), thẻ chứng nhận tiền thưởng",
+    "time_units": "tiếng chuông giáo đường, đồng hồ cát, tuần trăng, mùa đông giá rét"
+  },
+  "social_norms_and_taboos": [
+    "Phân biệt giai cấp rõ rệt giữa quý tộc, giáo hội, thương nhân và thường dân; không được xúc phạm gia huy lãnh chúa.",
+    "Cấm kỵ hắc ma thuật và triệu hồi tử linh; kẻ vi phạm sẽ bị Tòa án Dị giáo truy nã và thiêu sống.",
+    "Trong giới đánh thuê và mạo hiểm giả, khế ước bằng giấy da có dấu sáp là tối thượng, nhận tiền là phải hoàn thành.",
+    "Người dân vùng biên ải cực kỳ mê tín, vừa sợ hãi vừa khinh miệt những nữ chiến binh mang dấu ấn ma thuật hoặc đột biến.",
+    "Chia chiến lợi phẩm công bằng theo đóng góp trong tổ đội là quy tắc sống còn khi vào hầm mộ."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "niệm chú và kết giới ma pháp",
+      "giả kim dược liệu",
+      "rèn vũ khí thép và bạc",
+      "chủng tộc tinh linh, người lùn, quỷ tộc",
+      "chiến thuật kỵ binh và công thành",
+      "thần thoại và giáo điều cổ xưa"
+    ],
+    "forbidden_modern_concepts": [
+      "điện thoại thông minh",
+      "internet",
+      "súng trường hiện đại",
+      "ô tô",
+      "máy bay",
+      "AI",
+      "vệ tinh",
+      "nhựa tổng hợp",
+      "khoa học hạt nhân",
+      "thẻ tín dụng"
+    ]
+  },
+  "ambient_events": [
+    "Tiếng chuông giáo đường vang lên trầm đục giữa buổi hoàng hôn đỏ rực, báo hiệu giờ đóng cổng thành phía Bắc.",
+    "Một tờ giấy ủy thác săn ma sói vừa được đóng đinh lên bảng gỗ trước tửu quán, tiền thưởng lên tới năm mươi đồng vàng.",
+    "Sương mù lạnh buốt tràn từ khu rừng cổ thụ xuống con đường lát đá, ngọn đuốc dọc tường thành bỗng chập chờn sắc xanh kỳ dị.",
+    "Đoàn kỵ sĩ mặc giáp đen của Tòa án Dị giáo diễu qua quảng trường, khiến đám đông dân làng vội cúi đầu im bặt.",
+    "Mùi rượu lúa mạch nồng nặc hòa cùng tiếng gõ ly ồn ào trong quán trọ khi một nhóm mạo hiểm giả vừa trở về với vết thương đẫm máu."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Đừng nhìn vết sẹo trên tay ta nữa. Trả trước một nửa số đồng bạc, ta sẽ chặt đầu con ma vật dưới hầm mộ trước khi trăng lặn."
+    },
+    {
+      "register": "playful",
+      "line": "Này vị lữ khách, cái túi tiền kêu leng keng bên hông anh nghe vui tai phết đấy. Mời tôi một ly rượu mật ong đi, tôi chỉ cho lối tắt tránh trạm thu thuế của lãnh chúa."
+    },
+    {
+      "register": "passionate",
+      "line": "Dù ngôi làng này chỉ còn lại tro tàn và bóng tối, tôi vẫn sẽ nâng thanh kiếm này lên! Không ai đáng bị bỏ mặc cho lũ quỷ tộc dày xéo cả!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Dòng chảy ma lực quanh phế tích này đã bị bóp méo ít nhất hai trăm năm rồi. Nếu không giải mã được cổ ngữ trên bia đá kia, mọi kết giới chúng ta dựng lên đều vô ích."
+    }
+  ]
+}

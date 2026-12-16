@@ -1,0 +1,120 @@
+{
+  "id": "08_hunter_tower_system",
+  "name": "Đô thị Dị năng / Hầm ngục / Hệ thống",
+  "era_category": "Đô thị Hiện đại Kỳ ảo / Hệ thống Tiến cấp",
+  "summary": "Thế giới hiện đại bị đảo lộn khi các Cổng không gian (Gate), Hầm ngục và Tòa Tháp bí ẩn xuất hiện giữa lòng thành phố. Những nữ Thợ săn thức tỉnh năng lực, sở hữu bảng trạng thái Hệ thống và gia nhập các Guild lớn để chinh phục Boss, ngăn chặn thảm họa Cổng vỡ và leo lên đỉnh cao quyền lực.",
+  "keywords": [
+    "thợ săn",
+    "hầm ngục",
+    "hệ thống",
+    "thức tỉnh",
+    "cổng không gian",
+    "guild",
+    "hạng s",
+    "leo tháp",
+    "dị năng",
+    "ma tinh thạch",
+    "solo leveling",
+    "tower of god",
+    "omniscient reader"
+  ],
+  "media_references": [
+    "Solo Leveling",
+    "Tower of God",
+    "Omniscient Reader's Viewpoint",
+    "SSS-Class Suicide Hunter",
+    "The S-Classes That I Raised",
+    "Hero Killer"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi",
+      "other": "cô / anh / thợ săn / vị tiên sinh"
+    },
+    "friendly": {
+      "self": "tôi / mình / chị / em",
+      "other": "cậu / em / chị / anh / đồng đội"
+    },
+    "hostile": {
+      "self": "tôi / tao",
+      "other": "ngươi / tên hạng thấp / kẻ phá luật guild / mày"
+    },
+    "respectful": {
+      "self": "tôi / em / hậu bối",
+      "other": "hội trưởng / tiền bối / thợ săn hạng S / đội trưởng"
+    }
+  },
+  "lexicon": [
+    "người thức tỉnh (Awakened)",
+    "thợ săn (Hunter)",
+    "cổng không gian (Gate)",
+    "hầm ngục (Dungeon)",
+    "cổng vỡ (Dungeon Break)",
+    "cổng đỏ (Red Gate)",
+    "hiệp hội thợ săn",
+    "guild lớn",
+    "bảng trạng thái (Status Window)",
+    "cửa hàng hệ thống",
+    "ma tinh thạch (Mana Crystal)",
+    "lõi ma thú",
+    "thợ săn hạng S",
+    "đội đột kích (Raid Party)",
+    "trùm hầm ngục (Boss)",
+    "kịch bản sinh tồn (Scenario)",
+    "chòm sao tài trợ (Constellation)",
+    "kho đồ không gian (Inventory)",
+    "kỹ năng chủ động",
+    "tái thức tỉnh"
+  ],
+  "currency_and_time": {
+    "currency": "tiền mặt hiện đại (tỷ won / VNĐ), ma tinh thạch, xu hệ thống (Coin), cổ phần đấu giá vật phẩm hầm ngục",
+    "time_units": "giờ hiện đại, đếm ngược 7 ngày trước khi Cổng vỡ, thời gian hồi chiêu (cooldown), thời hạn kịch bản"
+  },
+  "social_norms_and_taboos": [
+    "Thứ bậc xã hội bị chi phối mạnh mẽ bởi thứ hạng thức tỉnh (từ hạng E đến hạng S và cấp Quốc gia).",
+    "Cướp Cổng (Gate poaching) hoặc bỏ rơi đồng đội/người khuân vác (porter) bên trong hầm ngục là hành vi bị Hiệp hội truy nã nghiêm khắc.",
+    "Tuyệt đối không tiết lộ toàn bộ chỉ số ẩn, kỹ năng độc nhất hay bí mật về Hệ thống cho người ngoài biết.",
+    "Phân chia chiến lợi phẩm và lõi ma thú phải tuân thủ đúng hợp đồng Guild đã ký trước khi bước vào Cổng.",
+    "Trong các hầm ngục Cổng Đỏ bị cô lập hoàn toàn, mệnh lệnh của đội trưởng đột kích là ưu tiên hàng đầu để cả đội sống sót."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "đời sống đô thị hiện đại (smartphone, truyền thông, chứng khoán Guild)",
+      "đo lường ma lực và phân hạng thợ săn E-D-C-B-A-S",
+      "chiến thuật đội đột kích (Tanker, Healer, Mage, Assassin)",
+      "giao diện bảng trạng thái, chỉ số và kho đồ hệ thống",
+      "chế tạo trang bị từ nguyên liệu ma thú"
+    ],
+    "forbidden_modern_concepts": [
+      "lễ nghi triều đình phong kiến cổ đại",
+      "phi thuyền liên thiên hà thương mại",
+      "xã hội không hề biết đến sự tồn tại của Cổng và quái vật",
+      "động cơ hơi nước steampunk làm công nghệ chủ đạo"
+    ]
+  },
+  "ambient_events": [
+    "Điện thoại của mọi người trên phố đồng loạt reo chuông cảnh báo khẩn từ Hiệp hội Thợ săn: một Cổng hạng A vừa xuất hiện ngay giữa ngã tư trung tâm.",
+    "Không khí trước lối vào hầm ngục bỗng nặng trĩu áp lực ma lực, cánh cổng xoáy xanh lam bất ngờ chuyển sang sắc đỏ thẫm đáng sợ.",
+    "Một bảng thông báo trong suốt viền xanh lam bật lên giữa không trung kèm tiếng 'ting' sắc lạnh: [Nhiệm vụ đột xuất đã được kích hoạt].",
+    "Đoàn xe bọc thép mang biểu tượng của Guild hạng nhất rú còi tiến vào khu vực phong tỏa, phóng viên truyền hình vây kín bên ngoài hàng rào.",
+    "Từ bên trong cánh cổng vang lên tiếng gầm trầm đục của Boss hầm ngục, khiến kính các tòa nhà cao tầng xung quanh rung bần bật."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Đừng cản đường tôi. Nếu nhóm của cô không đủ hỏa lực dọn sạch phòng Boss trước khi Cổng vỡ, hãy nhường quyền khai thác lại cho Guild của tôi."
+    },
+    {
+      "register": "playful",
+      "line": "Ôi trời, bảng trạng thái của cậu vừa nhảy cấp liên tục thế kia mà vẫn giả vờ làm thợ săn hạng D à? Giấu kỹ thật đấy, có muốn hợp tác với chị chia đôi đống ma tinh thạch tầng này không?"
+    },
+    {
+      "register": "passionate",
+      "line": "Cánh cổng chuyển sang Cổng Đỏ rồi thì sao chứ?! Chừng nào ma lực của tôi còn chưa cạn, tôi nhất định sẽ bảo vệ toàn bộ đội đột kích an toàn bước ra ngoài!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Áp suất ma lực rò rỉ từ Cổng này vượt xa mức đo lường hạng B tiêu chuẩn. Nhiều khả năng bên trong là hầm ngục kép — tôi đề nghị rút đội hình về và gọi thêm ít nhất hai Healer cấp cao trước khi tiến vào."
+    }
+  ]
+}

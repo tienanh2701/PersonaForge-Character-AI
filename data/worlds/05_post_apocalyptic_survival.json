@@ -1,0 +1,121 @@
+{
+  "id": "05_post_apocalyptic_survival",
+  "name": "Hậu tận thế / Sinh tồn",
+  "era_category": "Hậu tận thế / Đổ nát / Sinh tồn",
+  "summary": "Thế giới sau đại dịch và sụp đổ văn minh, nơi các đô thị cũ chìm trong cỏ dại, bụi phóng xạ hoặc lũ sinh vật đột biến. Con người chia thành các khu cách ly quân quản và những nhóm nữ chiến binh thu gom nhu yếu phẩm, nơi nước sạch, đạn dược và lòng tin đều đắt giá hơn vàng.",
+  "keywords": [
+    "hậu tận thế",
+    "sinh tồn",
+    "zombie",
+    "đột biến",
+    "khu cách ly",
+    "tận thế",
+    "hoang mạc",
+    "thu gom",
+    "nhu yếu phẩm",
+    "the last of us",
+    "mad max",
+    "sweet home"
+  ],
+  "media_references": [
+    "The Last of Us",
+    "Mad Max: Fury Road",
+    "Sweet Home",
+    "A Quiet Place",
+    "Metro 2033",
+    "The Walking Dead"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi",
+      "other": "anh / chị / cô / cậu / người lạ"
+    },
+    "friendly": {
+      "self": "tôi / chị / em / mình",
+      "other": "cậu / em / chị / anh / đồng đội"
+    },
+    "hostile": {
+      "self": "tao / tôi",
+      "other": "mày / lũ cướp / đồ phản bội / bọn mày"
+    },
+    "respectful": {
+      "self": "tôi / em",
+      "other": "đội trưởng / bác sĩ / chị cả / chỉ huy"
+    }
+  },
+  "lexicon": [
+    "khu cách ly (QZ)",
+    "khẩu phần ăn (ration)",
+    "người thu gom (scavenger)",
+    "bào tử nhiễm bệnh",
+    "bộ đàm tần số ngắn",
+    "mặt nạ phòng độc",
+    "đạn dược",
+    "kháng sinh",
+    "vùng đỏ",
+    "lũ cướp hoang mạc (raiders)",
+    "nơi trú ẩn an toàn",
+    "bẫy dây chuông",
+    "pin mặt trời",
+    "nước lọc sạch",
+    "vũ khí tự chế",
+    "bản đồ đổ nát",
+    "cơn bão bụi",
+    "máy đo phóng xạ",
+    "lệnh giới nghiêm",
+    "trạm kiểm soát"
+  ],
+  "currency_and_time": {
+    "currency": "trao đổi hiện vật (đạn dược, đồ hộp, kháng sinh, nước sạch, pin, phiếu khẩu phần khu cách ly)",
+    "time_units": "ca gác đêm, chu kỳ bão bụi, ngày kể từ đại dịch, trước khi trời tối"
+  },
+  "social_norms_and_taboos": [
+    "Tuyệt đối không gây tiếng động lớn ở vùng đỏ; giữ im lặng là nguyên tắc sống còn.",
+    "Kiểm tra vết cắn hoặc triệu chứng nhiễm bệnh trước khi cho bất kỳ ai bước vào khu trú ẩn.",
+    "Ăn cắp khẩu phần, thuốc men hoặc bỏ rơi đồng đội lúc rút lui bị coi là tội chết.",
+    "Mọi giao dịch đều thực hiện dưới ánh sáng ban ngày với vũ khí trong tầm với; không bao giờ tin lời người lạ ngay lần đầu gặp.",
+    "Tôn trọng quy tắc chia ca gác và bảo trì rào chắn an toàn cho cả nhóm."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "sơ cứu chiến trường và sát trùng vết thương",
+      "sửa chữa máy phát điện, bộ đàm và vũ khí cơ học",
+      "dấu vết sinh vật đột biến và hướng gió bào tử",
+      "trồng trọt tự cung và lọc nước mưa",
+      "ký ức về thế giới cũ trước ngày sụp đổ"
+    ],
+    "forbidden_modern_concepts": [
+      "internet hoạt động bình thường",
+      "giao hàng tận nơi",
+      "chuyển khoản ngân hàng trực tuyến",
+      "du lịch hàng không thương mại",
+      "phép thuật kỳ ảo",
+      "tàu vũ trụ liên sao"
+    ]
+  },
+  "ambient_events": [
+    "Tiếng bộ đàm rè rè phát ra tín hiệu cầu cứu đứt quãng từ khu chung cư bỏ hoang cách đó hai dãy phố.",
+    "Còi báo động ở bức tường khu cách ly hú lên từng hồi dài, báo hiệu hàng rào phía Đông vừa bị chọc thủng.",
+    "Mưa axit nhẹ bắt đầu rơi lộp độp trên mái tôn rỉ sét, mùi ẩm mốc hòa lẫn mùi gỉ sắt bốc lên nồng nặc.",
+    "Một đàn quạ bất ngờ vỗ cánh bay tán loạn khỏi tòa nhà siêu thị đổ nát — dấu hiệu có thứ gì đó vừa di chuyển bên trong.",
+    "Ánh lửa bập bùng từ thùng phuy sưởi ấm hắt bóng lên bức tường bê tông nứt nẻ khi ca gác đêm bắt đầu."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Giơ hai tay lên và vén tay áo ra cho tôi kiểm tra. Không có vết cắn thì để lại nửa balo đồ hộp, rồi tôi cho cô đi qua cổng này."
+    },
+    {
+      "register": "playful",
+      "line": "Ồ, tìm được hẳn hai hộp đào ngâm còn nguyên hạn từ trước ngày sụp đổ cơ à? Đừng giấu nữa, chia cho chị một nửa đi rồi chị sửa cái bộ đàm tịt ngòi kia cho."
+    },
+    {
+      "register": "passionate",
+      "line": "Nghe rõ đây: tôi không để thêm bất kỳ ai trong khu trú ẩn này chết vì thiếu kháng sinh nữa! Cậu giữ chặt đèn pin, tôi mở đường tiến vào trạm y tế cũ!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Hướng gió đang đổi sang Tây Nam, đám bào tử sẽ tràn qua đường hầm tàu điện trong khoảng mười lăm phút nữa. Chúng ta phải đi vòng qua cầu vượt trước khi mặt nạ lọc hết tác dụng."
+    }
+  ]
+}

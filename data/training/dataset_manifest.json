@@ -1,0 +1,212 @@
+{
+  "dataset_name": "PersonaForge Vietnamese Female Character AI Corpus",
+  "version": "1.0.0",
+  "language": "vi",
+  "character_gender_policy": "100% female",
+  "format": "ChatML JSONL with [THOUGHT]/[STATE]/[REPLY] tags and normalized multi-tag metadata",
+  "counts": {
+    "personas": 4,
+    "worlds": 8,
+    "manga_personality_tags": 37,
+    "source_files": {
+      "personas_dialogues.jsonl": 40,
+      "world_lexicon_corpus.jsonl": 64
+    },
+    "merged_total_records": 104,
+    "total_messages": 392,
+    "total_assistant_turns": 144
+  },
+  "files": {
+    "merged_corpus": "persona_ai/data/training/persona_world_conversations.jsonl",
+    "source_corpora": [
+      "persona_ai/data/training/personas_dialogues.jsonl",
+      "persona_ai/data/training/world_lexicon_corpus.jsonl"
+    ],
+    "personas_dir": "persona_ai/data/personas/",
+    "worlds_dir": "persona_ai/data/worlds/",
+    "tag_taxonomy": "persona_ai/data/tags/manga_personality_tags.json"
+  },
+  "persona_counts": {
+    "cunning_trickster": 26,
+    "guarded_intellectual": 26,
+    "passionate_idealist": 26,
+    "stoic_pragmatist": 26
+  },
+  "world_counts": {
+    "01_ancient_eastern_murim": 13,
+    "02_medieval_dark_fantasy_rpg": 24,
+    "03_industrial_steampunk": 8,
+    "04_modern_slice_of_life": 15,
+    "05_post_apocalyptic_survival": 8,
+    "06_cyberpunk_dystopia": 8,
+    "07_interstellar_space_opera": 12,
+    "08_hunter_tower_system": 8,
+    "historical": 5,
+    "urban_fantasy": 3
+  },
+  "persona_world_coverage_matrix": {
+    "cunning_trickster": {
+      "01_ancient_eastern_murim": 3,
+      "02_medieval_dark_fantasy_rpg": 5,
+      "03_industrial_steampunk": 2,
+      "04_modern_slice_of_life": 4,
+      "05_post_apocalyptic_survival": 2,
+      "06_cyberpunk_dystopia": 2,
+      "07_interstellar_space_opera": 3,
+      "08_hunter_tower_system": 2,
+      "historical": 3
+    },
+    "guarded_intellectual": {
+      "01_ancient_eastern_murim": 3,
+      "02_medieval_dark_fantasy_rpg": 6,
+      "03_industrial_steampunk": 2,
+      "04_modern_slice_of_life": 4,
+      "05_post_apocalyptic_survival": 2,
+      "06_cyberpunk_dystopia": 2,
+      "07_interstellar_space_opera": 3,
+      "08_hunter_tower_system": 2,
+      "historical": 2
+    },
+    "passionate_idealist": {
+      "01_ancient_eastern_murim": 3,
+      "02_medieval_dark_fantasy_rpg": 6,
+      "03_industrial_steampunk": 2,
+      "04_modern_slice_of_life": 4,
+      "05_post_apocalyptic_survival": 2,
+      "06_cyberpunk_dystopia": 2,
+      "07_interstellar_space_opera": 3,
+      "08_hunter_tower_system": 2,
+      "urban_fantasy": 2
+    },
+    "stoic_pragmatist": {
+      "01_ancient_eastern_murim": 4,
+      "02_medieval_dark_fantasy_rpg": 7,
+      "03_industrial_steampunk": 2,
+      "04_modern_slice_of_life": 3,
+      "05_post_apocalyptic_survival": 2,
+      "06_cyberpunk_dystopia": 2,
+      "07_interstellar_space_opera": 3,
+      "08_hunter_tower_system": 2,
+      "urban_fantasy": 1
+    }
+  },
+  "tag_distribution": {
+    "loyal": 52,
+    "protective": 52,
+    "suspicious_guarded": 52,
+    "blunt": 26,
+    "bokukko_tomboy": 26,
+    "bookworm_scholar": 26,
+    "cunning_manipulative": 26,
+    "dandere": 26,
+    "deadpan_dry_humor": 26,
+    "deredere": 26,
+    "genki": 26,
+    "hot_blooded": 26,
+    "kuudere": 26,
+    "melancholic": 26,
+    "ojou_sama": 26,
+    "polite_but_deadly": 26,
+    "prideful": 26,
+    "sadodere": 26,
+    "sharp_tongued": 26,
+    "stoic_warrior": 26,
+    "teasing_playful": 26,
+    "tsundere": 26,
+    "villainess": 26
+  },
+  "source_references": {
+    "personas": {
+      "cunning_trickster": [
+        "Penelope Eckhart (Villains Are Destined to Die, manhwa)",
+        "Medea Solon (Your Throne, manhwa)",
+        "Shinobu Kocho (Demon Slayer: Kimetsu no Yaiba, manga)",
+        "Roxana Agriche (Roxana, manhwa)"
+      ],
+      "guarded_intellectual": [
+        "Frieren (Sousou no Frieren, manga)",
+        "Maomao (The Apothecary Diaries, manga)",
+        "Kaguya Shinomiya (Kaguya-sama: Love Is War, manga)",
+        "Fern (Sousou no Frieren, manga)"
+      ],
+      "passionate_idealist": [
+        "Nobara Kugisaki (Jujutsu Kaisen, manga)",
+        "Yona (Akatsuki no Yona, manga)",
+        "Maka Albarn (Soul Eater, manga)",
+        "Erza Scarlet (Fairy Tail, manga)"
+      ],
+      "stoic_pragmatist": [
+        "Mikasa Ackerman (Attack on Titan, manga)",
+        "Cha Hae-In (Solo Leveling, manhwa)",
+        "Violet Evergarden (Violet Evergarden, manga)",
+        "Artoria Pendragon (Saber) (Fate/stay night, manga)"
+      ]
+    },
+    "worlds": {
+      "01_ancient_eastern_murim": [
+        "Tam Quốc Diễn Nghĩa",
+        "Anh Hùng Xạ Điêu",
+        "Thần Điêu Đại Hiệp",
+        "Tiếu Ngạo Giang Hồ",
+        "Hoa Sơn Tái Khởi",
+        "Phàm Nhân Tu Tiên"
+      ],
+      "02_medieval_dark_fantasy_rpg": [
+        "Sousou no Frieren",
+        "The Witcher",
+        "Berserk",
+        "Dungeons & Dragons",
+        "Claymore",
+        "Elden Ring"
+      ],
+      "03_industrial_steampunk": [
+        "Sherlock Holmes",
+        "Fullmetal Alchemist: Brotherhood",
+        "Arcane (Piltover & Zaun)",
+        "Violet Evergarden",
+        "Dược Sư Tự Sự (yếu tố suy luận cổ điển)",
+        "Moriarty the Patriot"
+      ],
+      "04_modern_slice_of_life": [
+        "Horimiya",
+        "Kaguya-sama: Love Is War",
+        "Bocchi the Rock!",
+        "Yumi's Cells",
+        "Skip and Loafer",
+        "Your Name (Kimi no Na wa)"
+      ],
+      "05_post_apocalyptic_survival": [
+        "The Last of Us",
+        "Mad Max: Fury Road",
+        "Sweet Home",
+        "A Quiet Place",
+        "Metro 2033",
+        "The Walking Dead"
+      ],
+      "06_cyberpunk_dystopia": [
+        "Cyberpunk 2077",
+        "Cyberpunk: Edgerunners",
+        "Ghost in the Shell",
+        "Akira",
+        "Blade Runner 2049",
+        "Alita: Battle Angel"
+      ],
+      "07_interstellar_space_opera": [
+        "Interstellar",
+        "Dune",
+        "Mass Effect",
+        "Star Wars",
+        "The Expanse",
+        "Honkai: Star Rail"
+      ],
+      "08_hunter_tower_system": [
+        "Solo Leveling",
+        "Tower of God",
+        "Omniscient Reader's Viewpoint",
+        "SSS-Class Suicide Hunter",
+        "The S-Classes That I Raised",
+        "Hero Killer"
+      ]
+    }
+  }
+}

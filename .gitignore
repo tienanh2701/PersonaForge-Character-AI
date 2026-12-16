@@ -1,0 +1,29 @@
+# Large model weights & adapters (exceed GitHub 100MB limit)
+models/
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+
+# Runtime databases, logs, and temporary bundles
+storage/*.db
+storage/*.db-wal
+storage/*.db-shm
+storage/kaggle_bundle/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment & OS
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

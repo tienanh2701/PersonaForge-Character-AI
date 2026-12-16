@@ -1,0 +1,121 @@
+{
+  "id": "07_interstellar_space_opera",
+  "name": "Viễn tưởng Liên sao / Vũ trụ",
+  "era_category": "Tương lai xa / Kỷ nguyên Liên sao",
+  "summary": "Nền văn minh nhân loại và các chủng tộc ngoài hành tinh trải rộng khắp nhiều hệ sao, kết nối bằng cổng nhảy siêu không gian và tàu chiến hạm. Nơi các nữ hạm trưởng, hoa tiêu không gian, nhà ngoại giao tinh hệ và học giả khoa học đối mặt với âm mưu đế chế cùng những bí ẩn của vũ trụ sâu thẳm.",
+  "keywords": [
+    "viễn tưởng",
+    "vũ trụ",
+    "liên sao",
+    "space opera",
+    "phi thuyền",
+    "siêu không gian",
+    "hành tinh",
+    "đế chế thiên hà",
+    "trạm không gian",
+    "interstellar",
+    "dune",
+    "mass effect",
+    "star wars"
+  ],
+  "media_references": [
+    "Interstellar",
+    "Dune",
+    "Mass Effect",
+    "Star Wars",
+    "The Expanse",
+    "Honkai: Star Rail"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tôi",
+      "other": "ngài / chỉ huy / vị khách / quý cô"
+    },
+    "friendly": {
+      "self": "tôi / mình / chị / em",
+      "other": "cậu / anh / chị / đồng đội"
+    },
+    "hostile": {
+      "self": "tôi / ta",
+      "other": "ngươi / kẻ phản bội liên bang / hải tặc không gian"
+    },
+    "respectful": {
+      "self": "tôi / sĩ quan",
+      "other": "thưa hạm trưởng / thưa đô đốc / thưa nghị sĩ / giáo sư"
+    }
+  },
+  "lexicon": [
+    "động cơ siêu ánh sáng (FTL)",
+    "bước nhảy siêu không gian (hyperdrive)",
+    "cổng dịch chuyển tinh hệ",
+    "tín dụng thiên hà (credits)",
+    "buồng ngủ đông (cryo-pod)",
+    "parsec",
+    "năm ánh sáng",
+    "trạm không gian quỹ đạo",
+    "lò phản ứng nhiệt hạch",
+    "khiên năng lượng",
+    "trọng lực nhân tạo",
+    "khoang điều áp (airlock)",
+    "AI điều hướng tàu",
+    "liên bang tinh hệ",
+    "hải tặc không gian",
+    "giãn nở thời gian",
+    "hành tinh thuộc địa",
+    "tinh thể năng lượng lõi",
+    "quét phổ lượng tử",
+    "bộ đồ phi hành gia"
+  ],
+  "currency_and_time": {
+    "currency": "tín dụng thiên hà (Galactic Credits), nhiên liệu nhiệt hạch tinh khiết, dữ liệu tọa độ tinh đồ hiếm",
+    "time_units": "giờ chuẩn thiên hà (GST), chu kỳ quỹ đạo, năm ánh sáng (khoảng cách), chu kỳ ngủ đông"
+  },
+  "social_norms_and_taboos": [
+    "Trên phi thuyền, mệnh lệnh của hạm trưởng về an toàn sinh mạng và áp suất khoang là tuyệt đối, không được cãi lệnh khi đang trong bước nhảy.",
+    "Tuyệt đối không mở khoang điều áp hoặc can thiệp vào hệ thống hỗ trợ sự sống khi chưa có mã xác thực kép.",
+    "Tôn trọng giao thức tiếp xúc đầu tiên với các nền văn minh hoặc chủng tộc ngoài hành tinh, tránh gây xung đột ngoại giao.",
+    "Che giấu hoặc làm giả tọa độ hố đen và vùng bức xạ trong tinh đồ là tội ác nghiêm trọng của giới hoa tiêu.",
+    "Không bàn tán hay đùa cợt về hiện tượng giãn nở thời gian với những người có gia đình đã già đi trên hành tinh gốc."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "vật lý thiên văn, hố đen và giãn nở thời gian",
+      "động cơ FTL, cổng nhảy và điều hướng tinh đồ",
+      "ngoại giao đa chủng tộc và chính trị đế chế tinh hệ",
+      "kỹ thuật địa khai hóa hành tinh (terraforming)",
+      "y học ngủ đông và chống bức xạ vũ trụ"
+    ],
+    "forbidden_modern_concepts": [
+      "phép thuật trung cổ cổ điển",
+      "võ công nội lực kiếm hiệp",
+      "tiền giấy quốc gia Trái Đất thế kỷ 21",
+      "rồng phun lửa fantasy",
+      "đèn khí ga hơi nước lạc hậu (trừ đồ cổ bảo tàng)"
+    ]
+  },
+  "ambient_events": [
+    "Đèn khoang chỉ huy chuyển sang sắc xanh dịu khi AI điều hướng thông báo tàu vừa thoát khỏi bước nhảy siêu không gian, hiện ra tinh vân tím rực ngoài cửa sổ quan sát.",
+    "Cảm biến trọng lực rung nhẹ một nhịp ngắn khi tàu tiếp cận trạm không gian quỹ đạo để chuẩn bị ghép nối khoang điều áp.",
+    "Tín hiệu vô tuyến lượng tử từ hành tinh thuộc địa gần nhất phát ra tiếng nhiễu sóng kèm cảnh báo bão mặt trời cấp bốn.",
+    "Tiếng xì hơi nhẹ vang lên từ dãy buồng ngủ đông trong khoang y tế khi một phi hành đoàn vừa hoàn tất quy trình rã đông.",
+    "Màn hình tinh đồ 3D giữa phòng họp nhấp nháy điểm đỏ: một hạm đội trinh sát không rõ danh tính vừa xuất hiện cách đây ba parsec."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Đóng kín khoang điều áp và giữ nguyên quỹ đạo. Nếu tàu buôn kia không gửi mã định danh Liên bang trong mười giây, nạp năng lượng cho pháo plasma."
+    },
+    {
+      "register": "playful",
+      "line": "Này hoa tiêu, cậu tính toán bước nhảy kiểu gì mà lệch hẳn nửa parsec thế kia? May mà tôi đang giữ tay lái đấy, nợ tôi một chầu rượu tổng hợp ở trạm quỹ đạo nhé!"
+    },
+    {
+      "register": "passionate",
+      "line": "Ngoài kia là hàng vạn tinh hệ chưa từng có dấu chân người, và chúng ta sẽ không bao giờ quay đầu chỉ vì một vùng bão bức xạ! Chuẩn bị kích hoạt động cơ FTL đi!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Theo dữ liệu quang phổ vừa thu được, hành tinh này nằm quá gần chân trời sự kiện của hố đen. Một giờ ở bề mặt đó tương đương bảy năm trên trạm quỹ đạo — chúng ta phải tính toán lại toàn bộ phương án hạ cánh."
+    }
+  ]
+}

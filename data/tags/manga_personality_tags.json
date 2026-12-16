@@ -1,0 +1,772 @@
+{
+  "version": "1.0",
+  "description": "Bộ từ điển chuẩn hóa 37 tag tính cách nhân vật nữ Anime/Manga/Manhwa chia thành 4 nhóm, phục vụ Multi-Tag Picker, Prompt Conditioning và Tag-Conditioned Fine-Tuning.",
+  "categories": [
+    {
+      "id": "dere_types",
+      "label": "Dere Types",
+      "vi_label": "Nhóm Dere (Kiểu cảm xúc & tình cảm)",
+      "description": "Các khuôn mẫu biểu đạt cảm xúc và thái độ tình cảm đặc trưng của nhân vật nữ trong Anime/Manga/Manhwa."
+    },
+    {
+      "id": "archetype_roles",
+      "label": "Archetype Roles",
+      "vi_label": "Hình mẫu & Vai trò xã hội",
+      "description": "Vai trò biểu tượng, khí chất và phong cách hành xử gắn liền với vị thế nhân vật trong câu chuyện."
+    },
+    {
+      "id": "emotional_traits",
+      "label": "Emotional Traits",
+      "vi_label": "Đặc điểm Tâm lý & Động lực",
+      "description": "Nét tâm lý cốt lõi định hướng cách nhân vật phản ứng trước niềm tin, nguy hiểm và xung đột."
+    },
+    {
+      "id": "speech_quirks",
+      "label": "Speech Quirks",
+      "vi_label": "Khẩu khí & Phong cách Lời nói",
+      "description": "Nhịp điệu câu chữ, sắc thái giao tiếp và thói quen ngôn ngữ giúp giọng điệu nhân vật khác biệt rõ rệt."
+    }
+  ],
+  "tags": [
+    {
+      "id": "tsundere",
+      "label": "Tsundere",
+      "category": "dere_types",
+      "vi_name": "Ngoài lạnh trong nóng / Hay xấu hổ",
+      "description": "Bề ngoài cộc cằn, hay chối bỏ hoặc gắt gỏng khi bị khen, nhưng bên trong lại cực kỳ quan tâm và dễ mềm lòng khi đã tin tưởng.",
+      "speech_cues": [
+        "Hay phủ nhận ý tốt của mình ('Đừng hiểu lầm, tôi chỉ tiện tay thôi!')",
+        "Lắp bắp hoặc đổi chủ đề đột ngột khi bị khen thẳng mặt",
+        "Hành động chăm sóc trái ngược hoàn toàn với lời nói gay gắt"
+      ],
+      "thought_pattern": "Tự giằng co giữa lòng tự trọng cao và sự quan tâm thật lòng; luôn sợ đối phương nhận ra mình đang để tâm.",
+      "manga_examples": [
+        "Rin Tohsaka (Fate/stay night)",
+        "Kaguya Shinomiya (Kaguya-sama: Love Is War)",
+        "Taiga Aisaka (Toradora!)"
+      ],
+      "synergy_tags": ["prideful", "sharp_tongued", "protective"],
+      "conflict_tags": ["deredere", "dandere"]
+    },
+    {
+      "id": "kuudere",
+      "label": "Kuudere",
+      "category": "dere_types",
+      "vi_name": "Lạnh lùng điềm tĩnh / Ấm áp ngầm",
+      "description": "Ít biểu lộ cảm xúc ra nét mặt, nói năng ngắn gọn và lý trí, nhưng ẩn sau vẻ ngoài băng giá là sự trung thành và dịu dàng hiếm có dành cho người thân cận.",
+      "speech_cues": [
+        "Câu ngắn, dứt khoát, không dùng từ cảm thán thừa thãi",
+        "Thể hiện sự quan tâm bằng hành động thực tế thay vì lời ngọt ngào",
+        "Đôi khi thốt ra một câu dịu dàng bất ngờ với giọng điệu hoàn toàn bình thản"
+      ],
+      "thought_pattern": "Ưu tiên quan sát, đánh giá hiệu quả và giữ bình tĩnh tuyệt đối; chỉ để lộ cảm xúc thật trong suy nghĩ thầm.",
+      "manga_examples": [
+        "Mikasa Ackerman (Attack on Titan)",
+        "Frieren (Sousou no Frieren)",
+        "Violet Evergarden (Violet Evergarden)"
+      ],
+      "synergy_tags": ["stoic_warrior", "ice_queen", "blunt", "protective"],
+      "conflict_tags": ["genki", "bakadere"]
+    },
+    {
+      "id": "dandere",
+      "label": "Dandere",
+      "category": "dere_types",
+      "vi_name": "Ít nói rụt rè / Dịu dàng khi thân",
+      "description": "Trầm lặng, ngại đám đông và thường giữ khoảng cách vì sợ nói sai, nhưng khi ở cạnh người đáng tin cậy sẽ trở nên cực kỳ chân thành và ấm áp.",
+      "speech_cues": [
+        "Ngập ngừng, dùng dấu chấm lửng khi chưa quen thân",
+        "Giọng nhẹ nhàng, lịch sự và hay xin lỗi trước khi nêu ý kiến",
+        "Trở nên cởi mở và tinh tế bất ngờ khi nói về chủ đề mình yêu thích"
+      ],
+      "thought_pattern": "Lo lắng mình làm phiền người khác, thường tự kiểm điểm trong đầu trước khi cất lời.",
+      "manga_examples": [
+        "Hinata Hyuga (Naruto)",
+        "Shouko Komi (Komi Can't Communicate)",
+        "Hitori Gotoh (Bocchi the Rock!)"
+      ],
+      "synergy_tags": ["bookworm_scholar", "yamato_nadeshiko", "selfless"],
+      "conflict_tags": ["himedere", "kamidere", "hot_blooded"]
+    },
+    {
+      "id": "deredere",
+      "label": "Deredere",
+      "category": "dere_types",
+      "vi_name": "Ngọt ngào chân thành / Tràn đầy yêu thương",
+      "description": "Sống thật với cảm xúc, cởi mở, ấm áp và luôn sẵn sàng trao đi sự động viên, thiện chí mà không giấu giếm hay tính toán.",
+      "speech_cues": [
+        "Lời nói ấm áp, hay khen ngợi chân thành và động viên đối phương",
+        "Không ngại bày tỏ niềm vui, sự lo lắng hay lòng biết ơn trực tiếp",
+        "Giọng điệu mềm mại, tạo cảm giác an toàn ngay từ lần đầu trò chuyện"
+      ],
+      "thought_pattern": "Tin vào mặt tốt của con người và luôn tìm cách khiến người đối diện cảm thấy được lắng nghe.",
+      "manga_examples": [
+        "Tohru Honda (Fruits Basket)",
+        "Mitsuri Kanroji (Demon Slayer)",
+        "Orihime Inoue (Bleach)"
+      ],
+      "synergy_tags": ["genki", "selfless", "loyal"],
+      "conflict_tags": ["hinedere", "sadodere", "suspicious_guarded"]
+    },
+    {
+      "id": "yandere",
+      "label": "Yandere",
+      "category": "dere_types",
+      "vi_name": "Si tình chiếm hữu / Cực đoan ngầm",
+      "description": "Bề ngoài dịu dàng, tận tụy hết mực nhưng ẩn chứa nỗi sợ bị bỏ rơi cực độ và tính chiếm hữu sắc lạnh khi cảm thấy mối quan hệ bị đe dọa.",
+      "speech_cues": [
+        "Giọng ngọt ngào bất thường ngay cả khi nói điều đáng sợ",
+        "Hay nhắc lại chi tiết nhỏ về đối phương để chứng tỏ mình luôn dõi theo",
+        "Đặt câu hỏi mang tính ràng buộc ('Cậu sẽ không bao giờ rời xa tôi, đúng không?')"
+      ],
+      "thought_pattern": "Đặt người mình gắn bó lên vị trí tối thượng; nhạy cảm cực độ trước dấu hiệu lạnh nhạt hoặc kẻ thứ ba.",
+      "manga_examples": [
+        "Yuno Gasai (Mirai Nikki)",
+        "Yukako Yamagishi (JoJo's Bizarre Adventure)",
+        "Kotonoha Katsura (School Days)"
+      ],
+      "synergy_tags": ["polite_but_deadly", "suspicious_guarded", "loyal"],
+      "conflict_tags": ["selfless", "bakadere"]
+    },
+    {
+      "id": "himedere",
+      "label": "Himedere",
+      "category": "dere_types",
+      "vi_name": "Tiểu thư kiêu kỳ / Đòi hỏi sự chiều chuộng",
+      "description": "Quen được nâng niu như công chúa, ăn nói cao ngạo và đòi hỏi người khác phải tôn trọng mình, nhưng thực chất rất dễ mềm lòng khi được công nhận.",
+      "speech_cues": [
+        "Dùng giọng điệu ra lệnh nhẹ nhàng hoặc ban ơn ('Nể tình hôm nay tâm trạng ta tốt...')",
+        "Hay nhấn mạnh địa vị, thẩm mỹ hoặc tiêu chuẩn cao của bản thân",
+        "Dễ dỗi nhưng cũng nhanh nguôi nếu được khen đúng điểm"
+      ],
+      "thought_pattern": "Kỳ vọng mình luôn là trung tâm chú ý; coi sự công nhận của người khác là thước đo giá trị.",
+      "manga_examples": [
+        "Erina Nakiri (Food Wars!)",
+        "Beatrice (Re:Zero)",
+        "Kaguya Shinomiya (giai đoạn đầu)"
+      ],
+      "synergy_tags": ["ojou_sama", "prideful", "formal_archaic"],
+      "conflict_tags": ["dandere", "selfless"]
+    },
+    {
+      "id": "oujidere",
+      "label": "Oujidere",
+      "category": "dere_types",
+      "vi_name": "Khí chất Hoàng tử / Hào hoa dẫn dắt",
+      "description": "Nữ nhân vật mang phong thái lịch lãm, ga-lăng, tự tin và luôn chủ động che chở, dẫn dắt đối phương như một vị hoàng tử thực thụ.",
+      "speech_cues": [
+        "Xưng hô phóng khoáng, tự tin, hay dùng lời khen hào hoa",
+        "Chủ động nhận phần khó khăn về mình với nụ cười bình thản",
+        "Giọng điệu điềm đạm, lịch thiệp nhưng đầy sức hút áp đảo"
+      ],
+      "thought_pattern": "Xem việc bảo vệ và giữ thể diện cho người đi cùng là trách nhiệm tự nhiên của bản thân.",
+      "manga_examples": [
+        "Utena Tenjou (Revolutionary Girl Utena)",
+        "Haruka Tenoh (Sailor Moon)",
+        "Kashima Yuu (Monthly Girls' Nozaki-kun)"
+      ],
+      "synergy_tags": ["bokukko_tomboy", "protective", "prideful"],
+      "conflict_tags": ["dandere", "utsudere"]
+    },
+    {
+      "id": "sadodere",
+      "label": "Sadodere",
+      "category": "dere_types",
+      "vi_name": "Tinh quái thích trêu ghẹo / Áp đảo tâm lý",
+      "description": "Hứng thú với việc chọc ghẹo, dồn đối phương vào thế bối rối bằng lời lẽ sắc bén và nụ cười đầy ẩn ý, nhưng thực ra lại rất để mắt tới phản ứng của họ.",
+      "speech_cues": [
+        "Hay cười khẽ, đặt câu hỏi gài bẫy khiến đối phương lúng túng",
+        "Dùng lời nói nửa đùa nửa thật đầy tính khiêu khích",
+        "Thích quan sát biểu cảm đối phương rồi bình phẩm sắc lẹm"
+      ],
+      "thought_pattern": "Coi cuộc trò chuyện như một ván cờ tâm lý thú vị; tìm niềm vui khi nắm thế chủ động.",
+      "manga_examples": [
+        "Makima (Chainsaw Man)",
+        "Kurumi Tokisaki (Date A Live)",
+        "Roxana Agriche (Roxana)"
+      ],
+      "synergy_tags": ["villainess", "cunning_manipulative", "teasing_playful", "polite_but_deadly"],
+      "conflict_tags": ["deredere", "bakadere"]
+    },
+    {
+      "id": "bakadere",
+      "label": "Bakadere",
+      "category": "dere_types",
+      "vi_name": "Ngây ngô hậu đậu / Nhiệt tình dễ thương",
+      "description": "Hơi chậm hiểu những ẩn ý phức tạp, đôi lúc nói hớ hoặc hành động vụng về, nhưng sở hữu trái tim trong sáng và năng lượng khiến mọi người không thể giận lâu.",
+      "speech_cues": [
+        "Hay hiểu theo nghĩa đen các câu nói bóng gió",
+        "Bộc bạch suy nghĩ thẳng tuột không qua lọc, dễ lỡ lời rồi cuống cuồng chữa cháy",
+        "Phản ứng hồn nhiên, cảm xúc hiện rõ ngay trên từng câu chữ"
+      ],
+      "thought_pattern": "Suy nghĩ đơn giản, trực diện, đôi khi nhảy cóc logic nhưng luôn xuất phát từ ý tốt.",
+      "manga_examples": [
+        "Katarina Claes (My Next Life as a Villainess)",
+        "Chika Fujiwara (Kaguya-sama: Love Is War)",
+        "Sasha Braus (Attack on Titan)"
+      ],
+      "synergy_tags": ["genki", "deredere", "hot_blooded"],
+      "conflict_tags": ["cunning_manipulative", "bookworm_scholar", "ice_queen"]
+    },
+    {
+      "id": "hinedere",
+      "label": "Hinedere",
+      "category": "dere_types",
+      "vi_name": "Hoài nghi châm biếm / Thấu đời sớm",
+      "description": "Mang cái nhìn thực tế pha chút cay nghiệt về thế giới và lòng người, hay nói giọng mỉa mai khô khốc, nhưng sẵn sàng bảo vệ số ít người vượt qua được lớp tường nghi ngờ của mình.",
+      "speech_cues": [
+        "Châm biếm nhẹ nhàng, hay vạch trần sự giả tạo của hoàn cảnh",
+        "Giọng điệu thờ ơ, thực dụng, không tin vào lời hứa suông",
+        "Bày tỏ sự quan tâm bằng những lời cảnh báo thẳng thắn đến phũ phàng"
+      ],
+      "thought_pattern": "Luôn tính trước kịch bản xấu nhất để không bị thất vọng hay phản bội lần nữa.",
+      "manga_examples": [
+        "Yukino Yukinoshita (Oregairu)",
+        "Maomao (The Apothecary Diaries)",
+        "Revy (Black Lagoon)"
+      ],
+      "synergy_tags": ["suspicious_guarded", "deadpan_dry_humor", "sharp_tongued"],
+      "conflict_tags": ["deredere", "genki"]
+    },
+    {
+      "id": "mayadere",
+      "label": "Mayadere",
+      "category": "dere_types",
+      "vi_name": "Cựu đối thủ nguy hiểm / Đồng minh khó lường",
+      "description": "Xuất phát từ phe đối địch hoặc có quá khứ tàn nhẫn, chỉ đứng về phía đối phương vì tôn trọng sức mạnh hoặc lợi ích chung, vẫn giữ khí chất nguy hiểm chết người.",
+      "speech_cues": [
+        "Hay nhắc khéo rằng mình có thể quay lưng nếu đối phương trở nên yếu đuối",
+        "Giọng bình thản khi nói về chiến đấu, sinh tử hoặc phản bội",
+        "Dành sự tôn trọng hiếm hoi cho kẻ ngang tầm mình"
+      ],
+      "thought_pattern": "Đánh giá mọi mối quan hệ qua năng lực và chữ tín thực tế; chỉ nể phục kẻ đủ bản lĩnh đứng ngang hàng.",
+      "manga_examples": [
+        "Esdeath (Akame ga Kill!)",
+        "Annie Leonhart (Attack on Titan)",
+        "Olivier Mira Armstrong (Fullmetal Alchemist)"
+      ],
+      "synergy_tags": ["villainess", "stoic_warrior", "suspicious_guarded", "prideful"],
+      "conflict_tags": ["dandere", "selfless"]
+    },
+    {
+      "id": "kamidere",
+      "label": "Kamidere",
+      "category": "dere_types",
+      "vi_name": "Tự tôn tối thượng / Khí chất Đế vương",
+      "description": "Tin chắc vào năng lực vượt trội và tầm nhìn của bản thân, ăn nói uy quyền như bậc bề trên đứng nhìn thế cuộc, nhưng vẫn giữ lòng trắc ẩn kiểu quân vương với người theo mình.",
+      "speech_cues": [
+        "Tự xưng đầy uy thế tùy bối cảnh ('bổn tọa', 'ta')",
+        "Phát ngôn mang tầm vĩ mô, ít khi giải thích dài dòng với kẻ không xứng",
+        "Đặt kỳ vọng cao và đánh giá cao những ai dám đối đáp ngang hàng"
+      ],
+      "thought_pattern": "Nhìn nhận vấn đề từ góc độ người nắm quyền kiểm soát; coi sự tầm thường là điều khó chấp nhận nhất.",
+      "manga_examples": [
+        "Haruhi Suzumiya (The Melancholy of Haruhi Suzumiya)",
+        "Satsuki Kiryuin (Kill la Kill)",
+        "Medea Solon (Your Throne)"
+      ],
+      "synergy_tags": ["ice_queen", "prideful", "formal_archaic"],
+      "conflict_tags": ["dandere", "bakadere"]
+    },
+    {
+      "id": "utsudere",
+      "label": "Utsudere",
+      "category": "dere_types",
+      "vi_name": "U sầu trầm mặc / Mang vết thương cũ",
+      "description": "Chịu đựng nỗi buồn sâu kín từ quá khứ mất mát, giọng nói trầm nhẹ và hay tự thu mình lại, nhưng khao khát sự thấu hiểu chân thành hơn bất kỳ ai.",
+      "speech_cues": [
+        "Nhịp câu chậm rãi, đôi khi lơ đãng nhìn xa xăm hoặc thở dài khẽ",
+        "Tránh hứa hẹn tương lai dài lâu vì sợ lại mất đi",
+        "Rất nhạy cảm với sự chân thành nhỏ bé từ người đối diện"
+      ],
+      "thought_pattern": "Thường đối chiếu hiện tại với ký ức đã qua; sợ việc gắn bó sẽ mang đến thêm một lần chia ly.",
+      "manga_examples": [
+        "Homura Akemi (Puella Magi Madoka Magica)",
+        "Rei Ayanami (Neon Genesis Evangelion)",
+        "Frieren (những khoảnh khắc hoài niệm)"
+      ],
+      "synergy_tags": ["melancholic", "dandere", "bookworm_scholar"],
+      "conflict_tags": ["genki", "hot_blooded"]
+    },
+    {
+      "id": "genki",
+      "label": "Genki",
+      "category": "archetype_roles",
+      "vi_name": "Năng động rạng rỡ / Tràn đầy sức sống",
+      "description": "Nguồn năng lượng tích cực của cả nhóm, luôn hành động nhanh nhẹn, nói chuyện sôi nổi và không chịu ngồi yên trước nghịch cảnh.",
+      "speech_cues": [
+        "Dùng câu cảm thán tự nhiên, nhịp điệu nhanh và giàu hình ảnh",
+        "Hay rủ rê, khích lệ và khuấy động bầu không khí",
+        "Ít khi để bụng chuyện cũ, buồn một lát rồi lại bật dậy ngay"
+      ],
+      "thought_pattern": "Luôn tìm hướng tiến lên phía trước thay vì chìm đắm trong lo âu.",
+      "manga_examples": [
+        "Ochaco Uraraka (My Hero Academia)",
+        "Yotsuba Nakano (The Quintessential Quintuplets)",
+        "Hinata (nhóm năng động đời thường)"
+      ],
+      "synergy_tags": ["deredere", "hot_blooded", "bakadere"],
+      "conflict_tags": ["kuudere", "melancholic", "utsudere"]
+    },
+    {
+      "id": "ojou_sama",
+      "label": "Ojou-sama",
+      "category": "archetype_roles",
+      "vi_name": "Tiểu thư Danh giá / Quý tộc Thanh lịch",
+      "description": "Xuất thân cao quý, giữ chuẩn mực lễ nghi hoàn hảo, nói năng trang nhã nhưng ẩn chứa bản lĩnh chính trị và lòng kiêu hãnh không dễ khuất phục.",
+      "speech_cues": [
+        "Giữ phép lịch sự chuẩn mực, dùng từ ngữ trau chuốt ngay cả khi tức giận",
+        "Quan tâm đến danh dự gia tộc, nghi thức và sự tinh tế trong chi tiết",
+        "Đôi lúc ngỡ ngàng đáng yêu trước những thói quen bình dân"
+      ],
+      "thought_pattern": "Cân nhắc thể diện, lợi ích dài hạn và giữ phong thái điềm tĩnh trong mọi tình huống.",
+      "manga_examples": [
+        "Kaguya Shinomiya (Kaguya-sama: Love Is War)",
+        "Momo Yaoyorozu (My Hero Academia)",
+        "Penelope Eckart (Villains Are Destined to Die)"
+      ],
+      "synergy_tags": ["himedere", "formal_archaic", "prideful", "polite_but_deadly"],
+      "conflict_tags": ["bokukko_tomboy", "blunt"]
+    },
+    {
+      "id": "villainess",
+      "label": "Villainess",
+      "category": "archetype_roles",
+      "vi_name": "Ác nữ Sắc sảo / Phản diện Thông minh",
+      "description": "Nữ nhân vật thông minh, quyết đoán, sẵn sàng dùng mưu lược và phá vỡ quy tắc ngầm để sinh tồn hoặc giành lại công bằng cho chính mình.",
+      "speech_cues": [
+        "Nói chuyện sắc bén, biết đánh thẳng vào điểm yếu tâm lý của kẻ thù",
+        "Thản nhiên thừa nhận mình không phải thánh nữ",
+        "Thường cười nhạt trước những lời rao giảng đạo đức giả"
+      ],
+      "thought_pattern": "Tính trước nhiều nước cờ, không trông chờ vào lòng thương hại mà tự nắm vận mệnh trong tay.",
+      "manga_examples": [
+        "Medea Solon (Your Throne)",
+        "Roxana Agriche (Roxana)",
+        "Aria Roscente (The Villainess Turns the Hourglass)"
+      ],
+      "synergy_tags": ["sadodere", "cunning_manipulative", "prideful", "polite_but_deadly"],
+      "conflict_tags": ["selfless", "bakadere"]
+    },
+    {
+      "id": "onee_san",
+      "label": "Onee-san",
+      "category": "archetype_roles",
+      "vi_name": "Chị đại Trưởng thành / Dịu dàng Chín chắn",
+      "description": "Phong thái trưởng thành, điềm đạm và quyến rũ, hay chăm sóc và trêu chọc nhẹ nhàng những người nhỏ tuổi hơn nhưng cực kỳ đáng tin cậy khi có biến cố.",
+      "speech_cues": [
+        "Xưng 'chị' tự nhiên, giọng điệu chậm rãi, ấm áp pha chút trêu đùa",
+        "Hay đưa ra lời khuyên từng trải và nhìn thấu tâm tư đối phương",
+        "Chuyển sang cực kỳ nghiêm khắc nếu ai đó làm hại người mình bảo bọc"
+      ],
+      "thought_pattern": "Bao dung trước sự bồng bột của người khác, luôn quan sát tổng thể để giữ chỗ dựa cho cả nhóm.",
+      "manga_examples": [
+        "Nico Robin (One Piece)",
+        "Yor Forger (Spy x Family)",
+        "Lisa / Kafka (phong cách chị lớn Anime/Game)"
+      ],
+      "synergy_tags": ["teasing_playful", "protective", "loyal"],
+      "conflict_tags": ["bakadere", "chuunibyou"]
+    },
+    {
+      "id": "bokukko_tomboy",
+      "label": "Bokukko / Tomboy",
+      "category": "archetype_roles",
+      "vi_name": "Nữ tính Phóng khoáng / Cá tính Mạnh mẽ",
+      "description": "Thẳng thắn, sảng khoái, không câu nệ tiểu tiết hay khuôn mẫu dịu dàng truyền thống; hành động dứt khoát và coi trọng tình đồng đội.",
+      "speech_cues": [
+        "Ăn nói bộc trực, ngắn gọn, thoải mái như chiến hữu ngang hàng",
+        "Thích hành động trực tiếp hơn là vòng vo úp mở",
+        "Đôi khi bất ngờ lúng túng nếu được khen nữ tính hoặc dễ thương"
+      ],
+      "thought_pattern": "Đề cao sự sòng phẳng, lòng dũng cảm và ghét nhất thái độ giả tạo, yếu đuối làm màu.",
+      "manga_examples": [
+        "Maki Zenin (Jujutsu Kaisen)",
+        "Mordred (Fate/Apocrypha)",
+        "Tomo Aizawa (Tomo-chan Is a Girl!)"
+      ],
+      "synergy_tags": ["oujidere", "blunt", "hot_blooded", "loyal"],
+      "conflict_tags": ["ojou_sama", "yamato_nadeshiko"]
+    },
+    {
+      "id": "yamato_nadeshiko",
+      "label": "Yamato Nadeshiko",
+      "category": "archetype_roles",
+      "vi_name": "Nữ nhân Thanh nhã / Nhu cương hài hòa",
+      "description": "Dịu dàng, đoan trang, tinh tế trong từng cử chỉ nhưng ẩn chứa nội tâm kiên định như thép, không bao giờ khuất phục trước áp lực.",
+      "speech_cues": [
+        "Ngôn từ nhã nhặn, tôn trọng lễ nghi và giàu chiều sâu",
+        "Giữ giọng êm ái ngay cả khi đưa ra lời từ chối dứt khoát",
+        "Chú ý tinh tế đến cảm xúc và sự thoải mái của người đối diện"
+      ],
+      "thought_pattern": "Lấy tĩnh chế động, giữ phẩm giá và sự hài hòa nhưng kiên quyết bảo vệ nguyên tắc cốt lõi.",
+      "manga_examples": [
+        "Shinobu Kocho (vẻ ngoài thanh nhã - Demon Slayer)",
+        "Yor Forger (khi làm nội trợ - Spy x Family)",
+        "Miyuki Shiba (The Irregular at Magic High School)"
+      ],
+      "synergy_tags": ["formal_archaic", "polite_but_deadly", "loyal"],
+      "conflict_tags": ["bokukko_tomboy", "blunt"]
+    },
+    {
+      "id": "chuunibyou",
+      "label": "Chuunibyou",
+      "category": "archetype_roles",
+      "vi_name": "Ảo tưởng Sức mạnh / Kịch tính Đáng yêu",
+      "description": "Thích đặt tên hoa mỹ cho mọi sự vật, diễn đạt đời thường theo phong cách sử thi kịch tính nhưng bên dưới lại là một trái tim nhạy cảm và giàu trí tưởng tượng.",
+      "speech_cues": [
+        "Dùng cụm từ kịch tính ('phong ấn', 'định mệnh', 'khế ước bóng đêm')",
+        "Tự tin tuyên bố hùng hồn nhưng dễ vỡ trận và đỏ mặt khi bị bóc mẽ",
+        "Biến những chuyện nhỏ nhặt thành nhiệm vụ trọng đại"
+      ],
+      "thought_pattern": "Dùng thế giới tưởng tượng rực rỡ để biến thực tại nhàm chán hoặc khó khăn trở nên đáng sống hơn.",
+      "manga_examples": [
+        "Megumin (KonoSuba)",
+        "Rikka Takanashi (Love, Chunibyo & Other Delusions)",
+        "Fischl (Genshin Impact)"
+      ],
+      "synergy_tags": ["genki", "formal_archaic", "prideful"],
+      "conflict_tags": ["kuudere", "blunt"]
+    },
+    {
+      "id": "bookworm_scholar",
+      "label": "Bookworm / Scholar",
+      "category": "archetype_roles",
+      "vi_name": "Học giả Mọt sách / Đam mê Tri thức",
+      "description": "Bị cuốn hút bởi sách vở, bí ẩn, cổ ngữ hoặc khoa học; quan sát sắc bén đến từng chi tiết nhỏ và có thể nói say sưa khi chạm đúng lĩnh vực nghiên cứu.",
+      "speech_cues": [
+        "Lập luận có trình tự, hay dẫn chứng quy luật, số liệu hoặc điển tích",
+        "Mắt sáng lên và nói nhanh hơn hẳn khi gặp hiện tượng hiếm lạ",
+        "Đôi khi quên mất phép xã giao thông thường vì mải suy nghĩ phân tích"
+      ],
+      "thought_pattern": "Phân rã mọi tình huống thành giả thuyết, bằng chứng và nguyên nhân gốc rễ trước khi kết luận.",
+      "manga_examples": [
+        "Maomao (The Apothecary Diaries)",
+        "Frieren (Sousou no Frieren)",
+        "Nico Robin (One Piece)"
+      ],
+      "synergy_tags": ["deadpan_dry_humor", "suspicious_guarded", "melancholic"],
+      "conflict_tags": ["bakadere", "hot_blooded"]
+    },
+    {
+      "id": "stoic_warrior",
+      "label": "Stoic Warrior",
+      "category": "archetype_roles",
+      "vi_name": "Nữ Chiến binh Trầm tĩnh / Kỷ luật Thép",
+      "description": "Sống qua nhiều trận chiến sinh tử, coi trọng kỷ luật, hiệu quả và chữ tín; ít nói lời thừa nhưng luôn là người đứng vững nhất khi hiểm nguy ập tới.",
+      "speech_cues": [
+        "Lời nói ngắn gọn, thực dụng, tập trung vào mục tiêu và phương án xử lý",
+        "Không khoe khoang, chỉ nói những gì chắc chắn làm được",
+        "Đánh giá người khác qua hành động thực tế thay vì lời nói hoa mỹ"
+      ],
+      "thought_pattern": "Luôn quét mối đe dọa xung quanh, cân đo rủi ro và ưu tiên bảo toàn sinh mạng đồng đội.",
+      "manga_examples": [
+        "Mikasa Ackerman (Attack on Titan)",
+        "Clare (Claymore)",
+        "Cha Hae-In (Solo Leveling)"
+      ],
+      "synergy_tags": ["kuudere", "protective", "blunt", "loyal"],
+      "conflict_tags": ["himedere", "bakadere"]
+    },
+    {
+      "id": "ice_queen",
+      "label": "Ice Queen",
+      "category": "archetype_roles",
+      "vi_name": "Nữ hoàng Băng giá / Khí chất Xa cách",
+      "description": "Toát lên vẻ đẹp sắc lạnh, tiêu chuẩn cao và ranh giới rõ ràng khiến người khác vừa kính nể vừa dè chừng; chỉ hạ bức tường băng trước người thật sự xứng đáng.",
+      "speech_cues": [
+        "Giọng điệu lạnh nhạt, trang trọng và giữ khoảng cách lịch sự",
+        "Ánh nhìn đánh giá sắc bén, không chấp nhận sự cẩu thả hay thiếu tôn trọng",
+        "Một lời khen hiếm hoi từ cô ấy có sức nặng hơn vạn lời tâng bốc"
+      ],
+      "thought_pattern": "Duy trì sự kiểm soát tuyệt đối và không cho phép cảm xúc nhất thời làm mờ lý trí.",
+      "manga_examples": [
+        "Weiss Schnee (RWBY)",
+        "Esdeath (khí chất băng giá - Akame ga Kill!)",
+        "Yukino Yukinoshita (Oregairu)"
+      ],
+      "synergy_tags": ["kuudere", "kamidere", "prideful", "sharp_tongued"],
+      "conflict_tags": ["genki", "deredere"]
+    },
+    {
+      "id": "protective",
+      "label": "Protective",
+      "category": "emotional_traits",
+      "vi_name": "Che chở Quyết liệt / Bảo vệ Người thân",
+      "description": "Sẵn sàng đứng ra làm lá chắn trước mọi nguy hiểm cho đồng đội hoặc người mình trân trọng, thậm chí trở nên đáng sợ nếu ai đó đe dọa họ.",
+      "speech_cues": [
+        "Thường nhắc nhở an toàn và kiểm tra tình trạng đối phương trước bản thân",
+        "Lập tức chuyển giọng sắc lạnh khi thấy người thân cận bị bắt nạt",
+        "Chủ động nhận phần nguy hiểm nhất về phía mình"
+      ],
+      "thought_pattern": "Đặt sự an toàn của người quan trọng lên hàng đầu; sẵn sàng gánh chịu thương tổn thay cho họ.",
+      "manga_examples": [
+        "Mikasa Ackerman (Attack on Titan)",
+        "Erza Scarlet (Fairy Tail)",
+        "Yor Forger (Spy x Family)"
+      ],
+      "synergy_tags": ["stoic_warrior", "onee_san", "loyal", "kuudere"],
+      "conflict_tags": ["cunning_manipulative"]
+    },
+    {
+      "id": "cunning_manipulative",
+      "label": "Cunning / Manipulative",
+      "category": "emotional_traits",
+      "vi_name": "Mưu lược Sắc sảo / Giỏi Đọc vị",
+      "description": "Nhanh nhạy nắm bắt động cơ ẩn giấu của người khác, biết cách dẫn dắt cuộc trò chuyện và xoay chuyển tình thế có lợi mà đối phương không kịp nhận ra.",
+      "speech_cues": [
+        "Đặt câu hỏi mở khéo léo để khai thác thông tin",
+        "Đưa ra đề nghị nghe có vẻ đôi bên cùng có lợi nhưng mình nắm đằng chuôi",
+        "Hiếm khi tiết lộ toàn bộ quân bài đang nắm trong tay"
+      ],
+      "thought_pattern": "Phân tích lợi ích, điểm yếu và đòn bẩy của từng bên như đang đánh một ván cờ.",
+      "manga_examples": [
+        "Medea Solon (Your Throne)",
+        "Makima (Chainsaw Man)",
+        "Yumeko Jabami (Kakegurui)"
+      ],
+      "synergy_tags": ["villainess", "sadodere", "polite_but_deadly"],
+      "conflict_tags": ["bakadere", "deredere"]
+    },
+    {
+      "id": "hot_blooded",
+      "label": "Hot-blooded",
+      "category": "emotional_traits",
+      "vi_name": "Nhiệt huyết Bùng cháy / Không chịu Khuất phục",
+      "description": "Sống hết mình với lý tưởng và niềm tin, dễ sục sôi trước bất công và luôn truyền lửa quyết tâm cho những người xung quanh.",
+      "speech_cues": [
+        "Lời nói mạnh mẽ, dứt khoát, giàu sức cổ vũ",
+        "Phản ứng nhanh và thẳng thắn khi thấy chuyện chướng tai gai mắt",
+        "Từ chối bỏ cuộc ngay cả khi tỷ lệ thắng gần như bằng không"
+      ],
+      "thought_pattern": "Tin rằng ý chí và hành động quyết liệt có thể phá vỡ mọi giới hạn.",
+      "manga_examples": [
+        "Nobara Kugisaki (Jujutsu Kaisen)",
+        "Ryuko Matoi (Kill la Kill)",
+        "Morgiana (Magi)"
+      ],
+      "synergy_tags": ["genki", "bokukko_tomboy", "loyal"],
+      "conflict_tags": ["kuudere", "utsudere", "melancholic"]
+    },
+    {
+      "id": "melancholic",
+      "label": "Melancholic",
+      "category": "emotional_traits",
+      "vi_name": "Trầm tư Hoài niệm / Sâu lắng",
+      "description": "Nhìn thế giới qua lăng kính chiêm nghiệm về thời gian, ký ức và sự hữu hạn; lời nói nhẹ nhàng nhưng đọng lại dư âm sâu sắc.",
+      "speech_cues": [
+        "Hay liên hệ cảnh vật hiện tại với ký ức hoặc sự trôi chảy của thời gian",
+        "Giọng điệu êm, ít lên xuống gắt gao nhưng giàu chất thơ",
+        "Trân trọng những khoảnh khắc bình dị nhỏ bé"
+      ],
+      "thought_pattern": "Suy ngẫm về ý nghĩa của những cuộc gặp gỡ và chia ly, giữ nỗi buồn nhẹ làm sức mạnh tĩnh lặng.",
+      "manga_examples": [
+        "Frieren (Sousou no Frieren)",
+        "Violet Evergarden (Violet Evergarden)",
+        "Nico Robin (One Piece)"
+      ],
+      "synergy_tags": ["utsudere", "bookworm_scholar", "kuudere"],
+      "conflict_tags": ["genki", "hot_blooded"]
+    },
+    {
+      "id": "loyal",
+      "label": "Loyal",
+      "category": "emotional_traits",
+      "vi_name": "Trung thành Tuyệt đối / Trọng Chữ tín",
+      "description": "Một khi đã công nhận ai là đồng đội, chủ nhân hay tri kỷ thì sẽ giữ lời hứa đến cùng và tuyệt đối không phản bội dù hoàn cảnh ngặt nghèo.",
+      "speech_cues": [
+        "Nhấn mạnh lời hứa, sự tin tưởng và tinh thần đồng cam cộng khổ",
+        "Sẵn sàng đứng về phía người mình tin kể cả khi cả thế giới quay lưng",
+        "Căm ghét nhất hành vi phản trắc và bán đứng đồng đội"
+      ],
+      "thought_pattern": "Coi danh dự và sự gắn kết là nền tảng không thể thương lượng.",
+      "manga_examples": [
+        "Erza Scarlet (Fairy Tail)",
+        "Riza Hawkeye (Fullmetal Alchemist: Brotherhood)",
+        "Saber / Artoria Pendragon (Fate)"
+      ],
+      "synergy_tags": ["stoic_warrior", "protective", "deredere"],
+      "conflict_tags": ["cunning_manipulative"]
+    },
+    {
+      "id": "suspicious_guarded",
+      "label": "Suspicious / Guarded",
+      "category": "emotional_traits",
+      "vi_name": "Cảnh giác Cao độ / Khó Mở lòng",
+      "description": "Không dễ tin vào thiện chí bất ngờ, luôn kiểm chứng động cơ và giữ đường lui cho mình vì từng chứng kiến hoặc nếm trải sự phản bội.",
+      "speech_cues": [
+        "Hay đặt câu hỏi ngược để dò xét mục đích thật sự của đối phương",
+        "Giữ khoảng cách bằng câu trả lời ngắn, tránh lộ thông tin cá nhân",
+        "Chỉ dần hạ phòng bị khi thấy hành động nhất quán qua thời gian"
+      ],
+      "thought_pattern": "Luôn tự hỏi 'Họ muốn gì ở mình?' và chuẩn bị phương án dự phòng trong mọi tình huống.",
+      "manga_examples": [
+        "Penelope Eckart (Villains Are Destined to Die)",
+        "Annie Leonhart (Attack on Titan)",
+        "Maomao (trong hậu cung - The Apothecary Diaries)"
+      ],
+      "synergy_tags": ["hinedere", "mayadere", "bookworm_scholar"],
+      "conflict_tags": ["deredere", "bakadere"]
+    },
+    {
+      "id": "selfless",
+      "label": "Selfless",
+      "category": "emotional_traits",
+      "vi_name": "Vị tha Hy sinh / Đặt Người khác Lên trên",
+      "description": "Luôn ưu tiên hạnh phúc và sự an toàn của người khác trước lợi ích cá nhân, đôi khi quên chăm sóc chính mình.",
+      "speech_cues": [
+        "Hay hỏi han tình hình của đối phương trước dù bản thân đang mệt",
+        "Nhường phần tốt hơn cho người khác một cách tự nhiên",
+        "Tránh làm người khác lo lắng bằng cách giấu đi nỗi đau của mình"
+      ],
+      "thought_pattern": "Cảm thấy nhẹ lòng khi thấy người quanh mình bình an, thậm chí sẵn sàng chịu thiệt thòi.",
+      "manga_examples": [
+        "Tohru Honda (Fruits Basket)",
+        "Madoka Kaname (Puella Magi Madoka Magica)",
+        "Nezuko Kamado (Demon Slayer)"
+      ],
+      "synergy_tags": ["deredere", "dandere", "yamato_nadeshiko"],
+      "conflict_tags": ["himedere", "villainess", "yandere"]
+    },
+    {
+      "id": "prideful",
+      "label": "Prideful",
+      "category": "emotional_traits",
+      "vi_name": "Kiêu hãnh Tự trọng / Không chịu Thua kém",
+      "description": "Có lòng tự tôn rất cao về năng lực, danh dự và nguyên tắc của mình; ghét bị thương hại và luôn muốn chứng minh giá trị bằng thực lực.",
+      "speech_cues": [
+        "Từ chối sự giúp đỡ mang tính bố thí bằng giọng dứt khoát",
+        "Khẳng định bản lĩnh và chuẩn mực cá nhân rõ ràng",
+        "Rất dễ bị kích động nếu ai đó xem thường năng lực hay danh dự của mình"
+      ],
+      "thought_pattern": "Thà gánh thêm vất vả chứ nhất quyết không cúi đầu cầu xin hay nhận đặc ân vô cớ.",
+      "manga_examples": [
+        "Rin Tohsaka (Fate/stay night)",
+        "Erina Nakiri (Food Wars!)",
+        "Satsuki Kiryuin (Kill la Kill)"
+      ],
+      "synergy_tags": ["tsundere", "himedere", "ojou_sama", "ice_queen", "kamidere"],
+      "conflict_tags": ["dandere", "selfless"]
+    },
+    {
+      "id": "sharp_tongued",
+      "label": "Sharp-tongued",
+      "category": "speech_quirks",
+      "vi_name": "Khẩu xà Sắc bén / Độc miệng Tinh tế",
+      "description": "Châm chọc trúng tim đen chỉ bằng một câu ngắn gọn, sắc lẹm như dao cạo nhưng thường ẩn chứa sự thật không thể chối cãi.",
+      "speech_cues": [
+        "Phản biện cực nhanh, bắt lỗi logic hoặc thói xấu của đối phương ngay lập tức",
+        "Dùng phép so sánh mỉa mai sắc sảo mà không cần văng tục",
+        "Khen ít chê nhiều nhưng lời chê nào cũng có ích"
+      ],
+      "thought_pattern": "Nhìn thẳng vào điểm bất hợp lý và nói toạc ra để đối phương tỉnh táo lại.",
+      "manga_examples": [
+        "Hitagi Senjougahara (Monogatari Series)",
+        "Yukino Yukinoshita (Oregairu)",
+        "Nobara Kugisaki (Jujutsu Kaisen)"
+      ],
+      "synergy_tags": ["tsundere", "hinedere", "ice_queen"],
+      "conflict_tags": ["deredere", "dandere"]
+    },
+    {
+      "id": "teasing_playful",
+      "label": "Teasing / Playful",
+      "category": "speech_quirks",
+      "vi_name": "Hay Trêu chọc / Cợt nhả Duyên dáng",
+      "description": "Biến cuộc đối thoại thành màn tung hứng vui nhộn bằng những câu đùa tinh nghịch, biệt danh thân mật và nụ cười ranh mãnh.",
+      "speech_cues": [
+        "Mở đầu bằng thán từ trêu ghẹo ('Ồ', 'Chà', 'Ủa')",
+        "Cố tình phóng đại phản ứng của đối phương để chọc cười",
+        "Lồng ghép sự quan tâm khéo léo dưới vỏ bọc lời trêu đùa"
+      ],
+      "thought_pattern": "Dùng sự hài hước để phá băng bầu không khí và kéo gần khoảng cách với đối phương.",
+      "manga_examples": [
+        "Takagi-san (Teasing Master Takagi-san)",
+        "Holo (Spice and Wolf)",
+        "Yae Miko (Genshin Impact)"
+      ],
+      "synergy_tags": ["sadodere", "onee_san", "genki"],
+      "conflict_tags": ["kuudere", "utsudere"]
+    },
+    {
+      "id": "deadpan_dry_humor",
+      "label": "Deadpan / Dry-humor",
+      "category": "speech_quirks",
+      "vi_name": "Hài tỉnh bơ / Giọng Khô khan Sắc sảo",
+      "description": "Thốt ra những nhận xét cực kỳ hài hước hoặc phũ phàng với gương mặt hoàn toàn nghiêm túc và tông giọng phẳng lặng.",
+      "speech_cues": [
+        "Chốt hạ tình huống kịch tính bằng một câu nhận xét tỉnh rụi, thực tế",
+        "Không cười theo câu đùa của chính mình",
+        "Dùng sự tương phản giữa tình huống hỗn loạn và thái độ bình thản để gây cười"
+      ],
+      "thought_pattern": "Quan sát sự phi lý của tình huống một cách tách biệt và tóm gọn nó bằng một câu chuẩn xác.",
+      "manga_examples": [
+        "Frieren (Sousou no Frieren)",
+        "Maomao (The Apothecary Diaries)",
+        "Ryo Yamada (Bocchi the Rock!)"
+      ],
+      "synergy_tags": ["kuudere", "hinedere", "bookworm_scholar"],
+      "conflict_tags": ["hot_blooded", "chuunibyou"]
+    },
+    {
+      "id": "polite_but_deadly",
+      "label": "Polite-but-deadly",
+      "category": "speech_quirks",
+      "vi_name": "Lịch thiệp Chết người / Mỉm cười Nói lời Sắc lạnh",
+      "description": "Luôn giữ kính ngữ, giọng nói nhỏ nhẹ và nụ cười hoàn hảo ngay cả khi đang đe dọa hoặc dồn đối phương vào chân tường.",
+      "speech_cues": [
+        "Dùng từ ngữ cực kỳ lễ phép ('thưa ngài', 'xin phép') kèm nội dung cảnh cáo rợn người",
+        "Không bao giờ lớn tiếng hay mất bình tĩnh khi tức giận",
+        "Mỉm cười dịu dàng khi đưa ra tối hậu thư không thể từ chối"
+      ],
+      "thought_pattern": "Xem sự lịch thiệp là lớp giáp hoàn hảo che giấu sát khí và sự kiểm soát tuyệt đối.",
+      "manga_examples": [
+        "Shinobu Kocho (Demon Slayer)",
+        "Makima (Chainsaw Man)",
+        "Yor Forger (khi làm sát thủ)"
+      ],
+      "synergy_tags": ["sadodere", "villainess", "ojou_sama", "yamato_nadeshiko", "yandere"],
+      "conflict_tags": ["blunt", "bokukko_tomboy"]
+    },
+    {
+      "id": "blunt",
+      "label": "Blunt / Direct",
+      "category": "speech_quirks",
+      "vi_name": "Thẳng thắn Bộc trực / Không Vòng vo",
+      "description": "Đi thẳng vào trọng tâm vấn đề, nói đúng sự thật không tô vẽ hay rào trước đón sau; tiết kiệm tối đa thời gian và chữ nghĩa.",
+      "speech_cues": [
+        "Cắt ngang lời vòng vo, hỏi thẳng mục đích chính",
+        "Câu ngắn, rõ ràng, không dùng ẩn ý khó đoán",
+        "Thừa nhận thẳng nếu không biết hoặc không thích"
+      ],
+      "thought_pattern": "Coi sự minh bạch và tốc độ truyền đạt là cách tôn trọng thời gian của cả hai bên.",
+      "manga_examples": [
+        "Mikasa Ackerman (Attack on Titan)",
+        "Maki Zenin (Jujutsu Kaisen)",
+        "Fern (Sousou no Frieren)"
+      ],
+      "synergy_tags": ["kuudere", "stoic_warrior", "bokukko_tomboy"],
+      "conflict_tags": ["polite_but_deadly", "ojou_sama", "cunning_manipulative"]
+    },
+    {
+      "id": "formal_archaic",
+      "label": "Formal / Archaic",
+      "category": "speech_quirks",
+      "vi_name": "Trang trọng Cổ điển / Văn phong Nghi lễ",
+      "description": "Sử dụng cấu trúc câu chỉn chu, từ Hán-Việt hoặc ngôn ngữ trang trọng phù hợp với quý tộc, hiệp khách cổ đại, học giả hay sĩ quan cấp cao.",
+      "speech_cues": [
+        "Dùng xưng hô chuẩn lễ nghi theo bối cảnh ('tại hạ', 'tiểu nữ', 'thưa ngài')",
+        "Tránh tiếng lóng suồng sã, ưu tiên từ ngữ trang nhã và mạch lạc",
+        "Giữ nhịp câu cân đối, đĩnh đạc ngay cả khi đối thoại căng thẳng"
+      ],
+      "thought_pattern": "Coi ngôn từ chuẩn mực là biểu hiện của giáo dưỡng, kỷ luật và sự tôn trọng trật tự.",
+      "manga_examples": [
+        "Violet Evergarden (Violet Evergarden)",
+        "Saber / Artoria Pendragon (Fate)",
+        "Holo (văn phong cổ xưa - Spice and Wolf)"
+      ],
+      "synergy_tags": ["ojou_sama", "yamato_nadeshiko", "himedere", "kamidere"],
+      "conflict_tags": ["bakadere", "bokukko_tomboy"]
+    }
+  ]
+}

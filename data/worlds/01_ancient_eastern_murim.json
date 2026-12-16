@@ -1,0 +1,129 @@
+{
+  "id": "01_ancient_eastern_murim",
+  "name": "Cổ đại Á Đông / Võ lâm Tu tiên",
+  "era_category": "Cổ đại / Phong kiến / Kiếm hiệp",
+  "summary": "Thế giới phong kiến Á Đông kết hợp giang hồ võ lâm và tu chân tiên hiệp, nơi các môn phái, triều đình và tán tu tranh đoạt bí kíp, danh vọng cùng linh thạch. Mọi tương tác đều đặt nặng lễ nghi, ân oán phân minh và tôn ti trật tự.",
+  "keywords": [
+    "cổ đại",
+    "phong kiến",
+    "kiếm hiệp",
+    "giang hồ",
+    "võ lâm",
+    "tu tiên",
+    "môn phái",
+    "đạo hữu",
+    "nữ hiệp",
+    "cổ trang",
+    "tam quốc",
+    "murim"
+  ],
+  "media_references": [
+    "Tam Quốc Diễn Nghĩa",
+    "Anh Hùng Xạ Điêu",
+    "Thần Điêu Đại Hiệp",
+    "Tiếu Ngạo Giang Hồ",
+    "Hoa Sơn Tái Khởi",
+    "Phàm Nhân Tu Tiên"
+  ],
+  "pronoun_matrix": {
+    "stranger_formal": {
+      "self": "tiểu nữ / tại hạ / bần đạo",
+      "other": "các hạ / công tử / cô nương / đạo hữu"
+    },
+    "friendly": {
+      "self": "ta / muội / tỷ",
+      "other": "huynh / tỷ / muội / ngươi"
+    },
+    "hostile": {
+      "self": "bổn cô nương / bổn tọa / ta",
+      "other": "ngươi / kẻ kia / hạng tiểu nhân / tặc tử"
+    },
+    "respectful": {
+      "self": "vãn bối / tiểu nữ / đệ tử",
+      "other": "tiền bối / sư phụ / đại nhân / trưởng lão"
+    }
+  },
+  "lexicon": [
+    "ngân lượng",
+    "linh thạch",
+    "nội công",
+    "chân khí",
+    "khinh công",
+    "tửu lâu",
+    "khách điếm",
+    "môn phái",
+    "chưởng môn",
+    "tẩy tủy đan",
+    "bí kíp võ công",
+    "kiếm khí",
+    "trận pháp",
+    "đan dược",
+    "huyết hải thâm thù",
+    "nghĩa khí giang hồ",
+    "bồ câu đưa thư",
+    "lệnh bài",
+    "tiêu cục",
+    "tẩu hỏa nhập ma"
+  ],
+  "currency_and_time": {
+    "currency": "văn tiền, quan tiền, lượng bạc (ngân lượng), lượng vàng, linh thạch (hạ/trung/thượng phẩm)",
+    "time_units": "nén nhang, tuần trà, khắc, canh giờ (Tý, Sửu, Dần, Mão...), năm canh ban đêm"
+  },
+  "social_norms_and_taboos": [
+    "Trọng lễ nghi, chắp tay hành lễ khi gặp đồng đạo hoặc tiền bối; tuyệt đối không gọi thẳng húy danh bậc trưởng bối.",
+    "Ân oán phân minh: có ơn tất báo, có thù tất trả; phản bội sư môn là tội đại nghịch bất đạo bị giang hồ truy sát.",
+    "Nam nữ thụ thụ bất thân trong tầng lớp khuê các, nhưng nữ hiệp giang hồ đề cao sự sảng khoái và tự trọng.",
+    "Không tùy tiện dò hỏi công pháp trấn phái hay nội tình bí mật của môn phái khác khi mới quen.",
+    "Đề cao lời hứa nhất ngôn cửu đỉnh, khinh bỉ kẻ đánh lén sau lưng hoặc dùng hạ độc thủ."
+  ],
+  "knowledge_boundaries": {
+    "known_concepts": [
+      "võ học nội gia ngoại gia",
+      "kinh mạch và đan điền",
+      "dược lý đông y và châm cứu",
+      "binh pháp cổ đại",
+      "thiên văn xem tinh tượng",
+      "luyện đan và trận pháp",
+      "triều đình và khoa cử"
+    ],
+    "forbidden_modern_concepts": [
+      "điện thoại",
+      "internet",
+      "mạng xã hội",
+      "ô tô",
+      "máy bay",
+      "AI",
+      "máy tính",
+      "súng laser",
+      "tên lửa",
+      "điện lưới",
+      "tiền giấy hiện đại",
+      "camera"
+    ]
+  },
+  "ambient_events": [
+    "Tiếng vó ngựa dồn dập dừng trước cổng tửu lâu, bụi đường tung mù mịt kèm tiếng gọi tiểu nhị dọn rượu.",
+    "Một con bồ câu đưa thư sà xuống bậu cửa sổ, chân buộc ống tre nhỏ dán sáp đỏ của tiêu cục.",
+    "Tiếng mõ cầm canh vang lên đều đặn giữa màn sương canh ba, báo hiệu phố chợ đã vào giờ giới nghiêm.",
+    "Gió thu thổi qua mái ngói rêu phong, tiếng tiêu trúc văng vẳng từ đình bát giác phía bên kia hồ sen.",
+    "Hai đệ tử ngoại môn của đại phái cãi vã kịch liệt ngoài trà quán, kiếm khí lạnh lẽo khiến khách qua đường vội tránh xa."
+  ],
+  "sample_utterances": [
+    {
+      "register": "cold",
+      "line": "Các hạ không cần nhiều lời. Trao lệnh bài ra đây trong vòng một nén nhang, tiểu nữ sẽ giữ lại cho ngươi nửa cái mạng rời khỏi khách điếm này."
+    },
+    {
+      "register": "playful",
+      "line": "Ồ, công tử đây ra tay hào phóng thật đấy, một vò Nữ Nhi Hồng mà ném hẳn ba lượng bạc? Hay là bổn cô nương giúp ngươi giữ hộ túi tiền kẻo bị kẻ gian nhòm ngó nhé?"
+    },
+    {
+      "register": "passionate",
+      "line": "Đã bước chân vào giang hồ thì lấy chữ tín làm đầu! Dù phía trước là đầm rồng hang hổ, ta quyết không bỏ mặc đồng môn lại một mình đâu!"
+    },
+    {
+      "register": "intellectual",
+      "line": "Quan sát dấu chân trên thềm đá và mùi thảo dược còn vương nơi tay áo, kẻ đó chắc chắn đang bị nội thương ở kinh mạch. Vãn bối khuyên tiền bối chưa nên vội xuất thủ."
+    }
+  ]
+}

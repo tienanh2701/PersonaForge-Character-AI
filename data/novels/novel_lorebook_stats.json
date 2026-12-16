@@ -1,0 +1,32 @@
+{
+  "total_works": 8000,
+  "datesim_and_romance_works": 2157,
+  "by_source_type": {
+    "VISUAL_NOVEL_DATESIM": 877,
+    "LIGHT_NOVEL": 1796,
+    "RPG_GAME_LORE": 832,
+    "MANHUA_LORE": 127,
+    "MANHWA_LORE": 26,
+    "MANGA_LORE": 3801,
+    "ANIME_WORLD_LORE": 541
+  },
+  "by_world_id": {
+    "01_ancient_eastern_murim": 497,
+    "02_medieval_dark_fantasy_rpg": 986,
+    "03_industrial_steampunk": 117,
+    "04_modern_slice_of_life": 4427,
+    "05_post_apocalyptic_survival": 123,
+    "06_cyberpunk_dystopia": 966,
+    "07_interstellar_space_opera": 555,
+    "08_hunter_tower_system": 329
+  },
+  "embedding_shape": [
+    8000,
+    384
+  ],
+  "embedding_dtype": "float16",
+  "embedding_file_mb": 5.86,
+  "jsonl_file_mb": 4.99,
+  "index_build_seconds": 333.76,
+  "total_build_seconds": 342.16
+}
