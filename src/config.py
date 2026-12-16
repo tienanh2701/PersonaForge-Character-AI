@@ -40,23 +40,33 @@ LOGS_DIR = PROJECT_ROOT / "logs"
 
 DB_PATH = Path(os.environ.get("PERSONA_DB_PATH", str(STORAGE_DIR / "persona_state.db")))
 
+_LOCAL_E5_DIR = PROJECT_ROOT / "models" / "e5-small"
 E5_MODEL_DIR = Path(
-    os.environ.get("PERSONA_E5_DIR", str(HEALTHCARE_ROOT / "models" / "e5-small"))
+    os.environ.get(
+        "PERSONA_E5_DIR",
+        str(_LOCAL_E5_DIR if _LOCAL_E5_DIR.exists() else (HEALTHCARE_ROOT / "models" / "e5-small")),
+    )
 )
 LORA_GGUF_PATH = PROJECT_ROOT / "models" / "personaforge-lora-f16.gguf"
 LORA_DEFAULT_SCALE = float(os.environ.get("PERSONA_LORA_SCALE", "0.20"))
 FINETUNED_GGUF_PATH = PROJECT_ROOT / "models" / "personaforge-qwen2.5-3b-q4_k_m.gguf"
-BASE_HEALTHCARE_GGUF_PATH = HEALTHCARE_ROOT / "models" / "llm" / "qwen2.5-3b-instruct-q4_k_m.gguf"
+_LOCAL_BASE_GGUF_PATH = PROJECT_ROOT / "models" / "llm" / "qwen2.5-3b-instruct-q4_k_m.gguf"
+BASE_HEALTHCARE_GGUF_PATH = (
+    _LOCAL_BASE_GGUF_PATH
+    if _LOCAL_BASE_GGUF_PATH.exists()
+    else (HEALTHCARE_ROOT / "models" / "llm" / "qwen2.5-3b-instruct-q4_k_m.gguf")
+)
 _DEFAULT_GGUF_PATH = (
     BASE_HEALTHCARE_GGUF_PATH
     if (LORA_GGUF_PATH.exists() and BASE_HEALTHCARE_GGUF_PATH.exists())
     else (FINETUNED_GGUF_PATH if FINETUNED_GGUF_PATH.exists() else BASE_HEALTHCARE_GGUF_PATH)
 )
 LLM_MODEL_PATH = Path(os.environ.get("PERSONA_LLM_MODEL_PATH", str(_DEFAULT_GGUF_PATH)))
+_LOCAL_LLAMA_BIN = PROJECT_ROOT / "bin" / "llama" / "llama-server.exe"
 LLAMA_SERVER_BIN = Path(
     os.environ.get(
         "PERSONA_LLAMA_BIN",
-        str(HEALTHCARE_ROOT / "bin" / "llama" / "llama-server.exe"),
+        str(_LOCAL_LLAMA_BIN if _LOCAL_LLAMA_BIN.exists() else (HEALTHCARE_ROOT / "bin" / "llama" / "llama-server.exe")),
     )
 )
 

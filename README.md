@@ -34,14 +34,19 @@ persona_ai/
 └── start_sandbox.ps1      # Script khởi chạy local trên Windows
 ```
 
-## Chạy nhanh trên Windows
+## Chạy nhanh trên Windows (Tái lập 100% trên máy mới)
 
-Yêu cầu Python 3.11+ và có sẵn `llama-server.exe` + `Qwen2.5-3B-Instruct-Q4_K_M` + `e5-small` ONNX (mặc định tự nhận diện từ thư mục anh em `../HealthCare`, hoặc truyền qua biến môi trường `PERSONA_LLAMA_BIN`, `PERSONA_LLM_MODEL_PATH`, `PERSONA_E5_DIR`):
+Yêu cầu Python 3.11+. Clone repo và chạy 3 lệnh sau để tự động tải `llama-server.exe` (Vulkan), `e5-small` ONNX và `Qwen2.5-3B-Instruct-Q4_K_M` (kèm sẵn trọng số LoRA `models/personaforge-lora-f16.gguf` trong repo):
 
 ```powershell
+git clone https://github.com/tienanh2701/PersonaForge-Character-AI.git
+cd PersonaForge-Character-AI
 pip install -r requirements.txt
+python scripts/setup_assets.py
 powershell -ExecutionPolicy Bypass -File .\start_sandbox.ps1 -OpenBrowser
 ```
+
+*(Nếu máy đã có sẵn `../HealthCare`, có thể chạy `python scripts/setup_assets.py --check` để kiểm tra mà không cần tải lại).*
 
 Truy cập `http://persona.localhost:8005` (hoặc `http://127.0.0.1:8005`).
 

@@ -41,12 +41,20 @@ function Resolve-HealthCareRoot {
 }
 
 $HealthCareRoot = Resolve-HealthCareRoot
+$LocalLlamaExe = Join-Path $ProjectRoot "bin\llama\llama-server.exe"
 $LlamaExe = if ($env:PERSONA_LLAMA_BIN) {
     $env:PERSONA_LLAMA_BIN
+} elseif (Test-Path $LocalLlamaExe) {
+    $LocalLlamaExe
 } else {
     Join-Path $HealthCareRoot "bin\llama\llama-server.exe"
 }
-$BaseHealthCareModel = Join-Path $HealthCareRoot "models\llm\qwen2.5-3b-instruct-q4_k_m.gguf"
+$LocalBaseModel = Join-Path $ProjectRoot "models\llm\qwen2.5-3b-instruct-q4_k_m.gguf"
+$BaseHealthCareModel = if (Test-Path $LocalBaseModel) {
+    $LocalBaseModel
+} else {
+    Join-Path $HealthCareRoot "models\llm\qwen2.5-3b-instruct-q4_k_m.gguf"
+}
 $LoraAdapterPath = Join-Path $ProjectRoot "models\personaforge-lora-f16.gguf"
 $LoraScale = if ($env:PERSONA_LORA_SCALE) { $env:PERSONA_LORA_SCALE } else { "0.20" }
 $FineTunedModel = Join-Path $ProjectRoot "models\personaforge-qwen2.5-3b-q4_k_m.gguf"

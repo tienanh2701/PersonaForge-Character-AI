@@ -1,9 +1,13 @@
-# Large model weights & adapters (exceed GitHub 100MB limit)
-models/
+# Runtime binaries & large weights (downloaded via `python scripts/setup_assets.py`)
+bin/
+models/*
 *.gguf
 *.safetensors
-*.bin
 *.onnx
+*.part
+
+# Keep the lightweight 57 MB trained LoRA adapter in Git for 1-click reproducibility
+!models/personaforge-lora-f16.gguf
 
 # Runtime databases, logs, and temporary bundles
 storage/*.db
